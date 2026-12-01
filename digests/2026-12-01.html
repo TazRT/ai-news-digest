@@ -38,6 +38,9 @@ h2::before{ content:""; width:4px; height:1.05em; border-radius:4px;
 h3{ display:block; width:100%; font-size:14px; font-weight:700; color:var(--fg-dim); letter-spacing:.06em;
     text-transform:uppercase; margin:28px 0 12px; padding-top:18px; border-top:1px solid var(--line); }
 .subsection{ display:block; margin:0 0 30px; }
+html,body{ max-width:100%; overflow-x:hidden; }
+*,*::before,*::after{ min-width:0; }
+h4,p,.explain{ overflow-wrap:anywhere; word-break:normal; }
 h3{ grid-column:1 / -1; }   /* グリッド内でも必ず改行して全幅に */
 .section{ margin-bottom:8px; }
 .card-grid{
