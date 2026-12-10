@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<title>AIニュース & 論文 & GitHub AI-Agent ダイジェスト 2026-12-10</title>
+<title>AIニュース & 論文 & GitHub AI-Agent ダイジェスト 2026-12-11</title>
 <style>
 /* ===== modern reset & tokens ===== */
 *, *::before, *::after { box-sizing: border-box; }
@@ -96,10 +96,10 @@ li::marker{ color:var(--accent); }
 <nav class="digest-nav">
   <a href="./">最新号</a>
   <a href="./digests/">過去号</a>
-  <span class="digest-nav-date">2026-12-10</span>
+  <span class="digest-nav-date">2026-12-11</span>
 </nav>
 
-<h1>🤖 AIニュース & 論文 & GitHub AI-Agent ダイジェスト 2026-12-10（JST）</h1>
+<h1>🤖 AIニュース & 論文 & GitHub AI-Agent ダイジェスト 2026-12-11（JST）</h1>
 <div class="section">
   <h2>📈 トレンド</h2>
   <ul class="trend-list">
@@ -120,22 +120,22 @@ li::marker{ color:var(--accent); }
 <div class="section">
   <h2>🔍 分析</h2>
   <div class="card">
-    <p>AI各社はエージェント機能の強化を競い、Geminiの仮想同僚など実運用を意識した発表が相次ぎました。GitHubではMCPサーバーや評価・監視ツールの公開が増えています。今日の最重要点は、関心がモデル単体からエージェント運用基盤へ移ったことです。</p>
+    <p>12月は年間総まとめとAWS re:Invent、OpenAI DevDayの発表が重なる時期です。GitHubではagent-frameworkやMCPレジストリでエージェント基盤の共通化が進みます。評価・監視ではLangfuseやPhoenixの整備が実装段階に入りました。</p>
     <h4>今日の要点</h4>
     <ul>
-      <li>GoogleがGemini「minis」で仮想同僚型エージェントを狙う</li>
-      <li>MCPサーバーとレジストリが公開され、接続標準の整備が進む</li>
-      <li>Arize Phoenixなどエージェント評価・監視のOSSが増加</li>
+      <li>Microsoftのagent-frameworkがGitHubで拡充。</li>
+      <li>MCPレジストリと公式serversで接続標準化が進行。</li>
+      <li>Arize PhoenixやLangfuseなど評価・監視ツールが増加。</li>
     </ul>
     <h4>注意点</h4>
     <ul>
-      <li>Claudeの悪用防止など、セキュリティ対策は各社で差がある</li>
-      <li>OSSの乱立で、フレームワーク選定と保守性の見極めが難しい</li>
+      <li>Claudeの悪用防止策が進み、安全性と利便性の両立が課題です。</li>
+      <li>エージェント基盤が乱立し、選定や保守の負担が増える可能性があります。</li>
     </ul>
     <h4>今後2週間の注目</h4>
     <ul>
-      <li>Gemini「minis」の提供範囲と実運用での評価が焦点</li>
-      <li>エージェント監視とMCP準拠の広がりを2週間追う</li>
+      <li>DevDayやre:Inventの発表が実装に移るかが焦点です。</li>
+      <li>エージェントの評価・監視ツールの標準化が進むか注目されます。</li>
     </ul>
   </div>
 </div>
@@ -146,61 +146,61 @@ li::marker{ color:var(--accent); }
       <h4>Latest AI announcements News | December, 2026 (STARTUP EDITION)</h4>
       <p>Cheaper AI is coming. <strong>NVIDIA&#x27;s Rubin platform claims a 10x cut in inference token costs</strong>.</p>
       <p class="meta">JST 不明 | <a href="https://blog.mean.ceo/latest-ai-announcements-news-december-2026/" target="_blank">出典</a></p>
-      <div class="explain"><strong>ポイント：</strong>NVIDIAのRubin基盤、推論トークン費を10分の1に削減と主張<br><strong>要約：</strong>NVIDIAの新プラットフォームRubinは、AI推論のトークンコストを10分の1に削減できるとしている。安価なAIの提供につながる動きとして紹介されたものとなる。</div>
-    </div>
-    <div class="card">
-      <h4>Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers</h4>
-      <p><strong>Google on Wednesday began a global rollout of its Gemini agent</strong> and introduced virtual co-workers with their own corporate email…</p>
-      <p class="meta">JST 不明 | <a href="https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html" target="_blank">出典</a></p>
-      <div class="explain"><strong>ポイント：</strong>Google、Geminiエージェントを世界展開し仮想同僚を発表<br><strong>要約：</strong>Googleは水曜日、Geminiエージェントの世界規模での展開を開始した。あわせて、自社の企業メールアドレスを持つ仮想の同僚「バーチャル・コワーカー」を導入すると発表した。</div>
-    </div>
-    <div class="card">
-      <h4>Anthropic tries to block Claude AI from being used to crack security systems</h4>
-      <p><strong>Artificial intelligence</strong> (<strong>AI</strong>) giant Anthropic has announced safety measures to try to stop its Claude models from being used to find ways…</p>
-      <p class="meta">JST 不明 | <a href="https://www.bbc.com/news/articles/cmg46px4gee7o" target="_blank">出典</a></p>
-      <div class="explain"><strong>ポイント：</strong>Anthropic、Claudeの悪用を防ぐための安全対策を発表<br><strong>要約：</strong>Anthropicは、Claudeモデルがセキュリティシステムを突破する目的で使われるのを防ぐため、安全対策を発表した。AIの悪用を防ぐための措置として打ち出されたものとなる。</div>
-    </div>
-    <div class="card">
-      <h4>OpenAI News | OpenAI</h4>
-      <p><strong>Joint statement on transition to post-quantum cryptography</strong> &gt; cover</p>
-      <p class="meta">JST 不明 | <a href="https://openai.com/news/" target="_blank">出典</a></p>
-      <div class="explain"><strong>ポイント：</strong>OpenAI、ポスト量子暗号への移行をめぐる共同声明を公表した<br><strong>要約：</strong>OpenAIは、ポスト量子暗号への移行に関する共同声明を公表した。量子コンピュータによる解読を想定し、より強固な暗号方式への移行を扱う内容の声明として発表された。</div>
+      <div class="explain"><strong>ポイント：</strong>NVIDIAのRubin基盤、推論コストを10分の1に削減へ<br><strong>要約：</strong>NVIDIAは新しいRubinプラットフォームで、推論トークンのコストを最大10分の1に削減できると主張している。安価なAIの実現をにらんだ発表で、2026年12月の注目ニュースとなった。</div>
     </div>
     <div class="card">
       <h4>AI News: Artificial Intelligence Stories, Ranked | AI Weekly</h4>
       <p>OpenAI says its newest model meets its &quot;High&quot; bar for <strong>AI</strong> self-improvement.</p>
       <p class="meta">JST 不明 | <a href="https://aiweekly.co/" target="_blank">出典</a></p>
-      <div class="explain"><strong>ポイント：</strong>OpenAI、最新モデルがAI自己改善の「High」基準を満たすと発表<br><strong>要約：</strong>OpenAIは、最新モデルがAIの自己改善に関する自社基準「High」を満たしたと明らかにした。モデルが自力で能力を高められるかどうかを測る評価での達成となる。</div>
+      <div class="explain"><strong>ポイント：</strong>OpenAIの最新モデル、AI自己改善の「High」基準を満たす<br><strong>要約：</strong>OpenAIは最新モデルが、AIの自己改善に関する自社基準「High」を満たしたと述べている。AI Weeklyはこれを今週の主要な話題の一つとして報じている。</div>
     </div>
     <div class="card">
       <h4>2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches</h4>
       <p><strong>AWS announced AWS Greenlight in preview, a first-of-its-kind automated reasoning service</strong> that keeps agents within bounds and on task, so…</p>
       <p class="meta">JST 不明 | <a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates" target="_blank">出典</a></p>
-      <div class="explain"><strong>ポイント：</strong>AWS、エージェントを範囲内に保つ自動推論サービス提供を発表<br><strong>要約：</strong>AWSはre:Inventで、自動推論サービス「AWS Greenlight」のプレビュー提供を発表した。AIエージェントが範囲を超えず、作業を継続できるようにする仕組みとなる。</div>
+      <div class="explain"><strong>ポイント：</strong>AWS、エージェントを範囲内に保つ自動推論サービス「Greenlight」を予告<br><strong>要約：</strong>AWSは年次イベントで「AWS Greenlight」をプレビュー公開すると発表した。エージェントを決められた範囲と作業内容にとどめる、初の自動推論サービスだとしている。</div>
     </div>
     <div class="card">
       <h4>AI News Today — Latest AI Announcements, Model Releases & Research</h4>
       <p><strong>OpenAI said it will acquire Ona to bring secure cloud execution and orchestration into its Codex ecosystem</strong>, letting long-running agents…</p>
       <p class="meta">JST 不明 | <a href="https://www.donvitocodes.com/ai-news" target="_blank">出典</a></p>
-      <div class="explain"><strong>ポイント：</strong>OpenAI、Ona買収でCodexに安全なクラウド実行を統合<br><strong>要約：</strong>OpenAIは、Onaを買収すると発表した。安全なクラウド上での実行とオーケストレーションをCodexの生態系に取り込み、長時間稼働するエージェントを可能にする。</div>
+      <div class="explain"><strong>ポイント：</strong>OpenAI、Onaを買収しCodexに安全なクラウド実行を統合<br><strong>要約：</strong>OpenAIはOnaを買収し、安全なクラウド実行とオーケストレーションをCodexの生態系に取り込むと発表した。長時間稼働するエージェントを動かせるようになるという。</div>
+    </div>
+    <div class="card">
+      <h4>AI News December 9, 2026: Top Stories, Model Releases ...</h4>
+      <p>Top stories of the day: <strong>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</strong> TechCrunch AI</p>
+      <p class="meta">JST 不明 | <a href="https://www.aienews.org/digest/2026-12-09/" target="_blank">出典</a></p>
+      <div class="explain"><strong>ポイント：</strong>Google、Geminiの小型アシスタント「minis」を公開<br><strong>要約：</strong>GoogleはGeminiの小型モデル群「minis」を公開した。DotsやMuseのような、仕事を手伝うかわいらしいアシスタントとして提供されると報じられている。</div>
     </div>
     <div class="card">
       <h4>The latest AI news we announced in July 2026</h4>
       <p><strong>We gave developers faster, more efficient Gemini models for scaling production agents and advancing robotics</strong>.</p>
       <p class="meta">JST 不明 | <a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-july-2026/" target="_blank">出典</a></p>
-      <div class="explain"><strong>ポイント：</strong>Google、本番エージェントとロボティクス向けに高速Gemini提供<br><strong>要約：</strong>Googleは、より高速で効率的なGeminiモデルを開発者に提供したと発表した。本番環境のエージェントを拡張し、ロボティクスを進めるためのモデルとして位置づけられる。</div>
+      <div class="explain"><strong>ポイント：</strong>Google、開発者向けに高速なGeminiモデルを提供開始<br><strong>要約：</strong>Googleは2026年7月、開発者向けに高速で効率の良いGeminiモデルを提供した。本番環境で動くエージェントの拡大と、ロボティクス分野の推進を後押しする。</div>
     </div>
     <div class="card">
-      <h4>OpenAI DevDay 2026: The biggest news and announcements | The Verge</h4>
-      <p>During its DevDay keynote on Tuesday, <strong>OpenAI announced that Dots will serve as always-on AI assistants</strong> that can “do nearly anything”…</p>
-      <p class="meta">JST 不明 | <a href="https://www.theverge.com/ai-artificial-intelligence/1001681/openai-devday-2026-biggest-news-announcements" target="_blank">出典</a></p>
-      <div class="explain"><strong>ポイント：</strong>OpenAI DevDay、常時稼働AIアシスタント「Dots」を発表<br><strong>要約：</strong>OpenAIはDevDayの基調講演で、Dotsを常時稼働のAIアシスタントとして提供すると発表した。「ほぼ何でもできる」とされ、AIを常に使える形にする狙いが示された。</div>
+      <h4>Anthropic tries to block Claude AI from being used to crack security systems</h4>
+      <p>Artificial intelligence (AI) giant <strong>Anthropic has announced safety measures to try to stop its Claude models from being used</strong> to find ways…</p>
+      <p class="meta">JST 不明 | <a href="https://www.bbc.com/news/articles/cmg46px4gee7o" target="_blank">出典</a></p>
+      <div class="explain"><strong>ポイント：</strong>Anthropic、Claudeのサイバー悪用を防ぐ安全策を公表<br><strong>要約：</strong>Anthropicは、自社のClaudeモデルがセキュリティシステムの突破に使われるのを防ぐ安全策を発表した。攻撃手法を探す用途への悪用を食い止める狙いがある。</div>
     </div>
     <div class="card">
       <h4>November 2026 AI News Roundup: Riemann, ARTEX, and Out and Back Again</h4>
       <p>xAI’s own <strong>AI</strong> agent, Grok Bot, is hitting much more aggressive usage limits because of expense.</p>
       <p class="meta">JST 不明 | <a href="https://www.ptechpartners.com/2026/12/08/november-2026-ai-news-roundup-riemann-artex-and-out-and-back-again/" target="_blank">出典</a></p>
-      <div class="explain"><strong>ポイント：</strong>xAIのGrok Bot、コストの増大で利用上限を大幅に厳格化<br><strong>要約：</strong>xAIのAIエージェント「Grok Bot」は、費用の増大を理由として利用上限が大幅に厳しくなった。利用できる回数が、これまでより積極的に制限される形へと変わる。</div>
+      <div class="explain"><strong>ポイント：</strong>xAIのGrok Bot、費用増を理由に利用上限を大きく厳格化<br><strong>要約：</strong>発表によると、xAIのAIエージェント「Grok Bot」は、費用がかさむことを理由に利用上限を大幅に厳しくした。利用できる回数や量が以前より強く制限されることになる。</div>
+    </div>
+    <div class="card">
+      <h4>The latest AI news we announced in November 2026</h4>
+      <p>This month’s headline belongs to our expanding Gemini 4 series, as <strong>we introduced Gemini 4 Neon, Carbon, and Hydrogen</strong>.</p>
+      <p class="meta">JST 不明 | <a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/" target="_blank">出典</a></p>
+      <div class="explain"><strong>ポイント：</strong>Google、Gemini 4のNeon・Carbon・Hydrogenを発表<br><strong>要約：</strong>Googleは拡大中のGemini 4シリーズに「Neon」「Carbon」「Hydrogen」を追加した。11月の同社発表の中で最も注目された話題だとしている。</div>
+    </div>
+    <div class="card">
+      <h4>OpenAI DevDay 2026: The biggest news and announcements | The Verge</h4>
+      <p>During its DevDay keynote on Tuesday, <strong>OpenAI announced that Dots will serve as always-on AI assistants</strong> that can “do nearly anything”…</p>
+      <p class="meta">JST 不明 | <a href="https://www.theverge.com/ai-artificial-intelligence/1001681/openai-devday-2026-biggest-news-announcements" target="_blank">出典</a></p>
+      <div class="explain"><strong>ポイント：</strong>OpenAI、常時稼働のAIアシスタント「Dots」をDevDayで発表<br><strong>要約：</strong>OpenAIはDevDayの基調講演で、Dotsが常時起動のAIアシスタントとして「ほぼ何でも」こなせると発表した。利用者の作業を継続的に支える機能として示された。</div>
     </div>
   </div>
 </div>
@@ -210,81 +210,75 @@ li::marker{ color:var(--accent); }
     <h3>A. AI Agent フレームワーク</h3>
     <div class="card-grid">
       <div class="card">
-        <h4>ai-agent-framework · GitHub Topics · GitHub</h4>
-        <p>Open-source self-hosted AI agent runtime and multi-agent framework for autonomous agent swarms. Open-source TypeScript <strong>AI agent framework</strong>.</p>
-        <div class="explain"><strong>ポイント：</strong>GitHubのai-agent-frameworkトピック、TypeScript基盤を集約<br><strong>要約：</strong>GitHubのトピックページで、セルフホスト可能なオープンソースAIエージェント実行環境やマルチエージェント基盤を紹介している。TypeScript製のエージェントフレームワークもここに分類される。</div>
+        <h4>ai-agents-framework · GitHub Topics · GitHub</h4>
+        <p>GitHub is where people build software. More than 225 million people use GitHub to discover, fork, and contribute to over 800 million projects.</p>
+        <div class="explain"><strong>ポイント：</strong>GitHubのai-agents-frameworkトピック特集<br><strong>要約：</strong>GitHubは2億2500万人以上が利用し、8億以上のプロジェクトが公開される開発者向けプラットフォーム。このトピックページではAIエージェント関連のフレームワークをまとめて一覧できる。</div>
         <p class="meta">スター: ?</p>
-        <a href="https://github.com/topics/ai-agent-framework" target="_blank">GitHubを開く</a>
+        <a href="https://github.com/topics/ai-agents-framework" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
-        <h4>ai-agents · GitHub Topics · GitHub</h4>
-        <p>tree-sitter skills mcp code-analysis ast gemini knowledge-graph code-search developer-tools cursor leiden codex <strong>ai-agents</strong> rag graphify llm graphrag…</p>
-        <div class="explain"><strong>ポイント：</strong>GitHubのai-agentsトピック、MCP・RAG・Codex関連を掲載<br><strong>要約：</strong>GitHubのai-agentsトピックには、tree-sitterやMCP、RAG、GraphRAG、Codexなど開発者向けツールのタグが並ぶ。知識グラフやコード検索を含むエージェント関連リポジトリを横断的に探せる。</div>
-        <p class="meta">スター: ?</p>
-        <a href="https://github.com/topics/ai-agents" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
-        <h4>GitHub - google/adk-python: An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. · GitHub</h4>
-        <p><strong>An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents</strong> with flexibility and control.</p>
-        <div class="explain"><strong>ポイント：</strong>GoogleのADK-Python、エージェント構築・評価・配備を支援<br><strong>要約：</strong>Googleが公開するオープンソースのPythonツールキットで、AIエージェントの構築・評価・配備をコード主体で行える。柔軟性と制御性を重視した設計をうたっている。</div>
-        <p class="meta">スター <span class="num">22,606</span></p>
+        <h4>GitHub - microsoft/agent-framework: A framework for building ...</h4>
+        <p>Microsoft Agent Framework (MAF) is an open, multi-language framework for building production-grade AI agents and multi-agent workflows in .NET and Python. Microsoft Agent Framework is built for teams </p>
+        <div class="explain"><strong>ポイント：</strong>Microsoftが.NET/Python向けエージェント基盤を公開<br><strong>要約：</strong>マイクロソフトが.NETとPython向けに、本番運用可能なAIエージェント構築フレームワークをGitHubで公開している。複数のエージェントを連携させるワークフローを組め、チーム利用を想定した設計となっている。</div>
+        <p class="meta">スター <span class="num">282</span></p>
         <div class="bar"><i style="width:100%"></i></div>
-        <a href="https://github.com/google/adk-python" target="_blank">GitHubを開く</a>
+        <a href="https://github.com/microsoft/agent-framework" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
-        <h4>GitHub - MervinPraison/PraisonAI: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. · GitHub</h4>
-        <p><strong>Open-source Python agent framework</strong> that runs fully offline. Each task moves to your own AI only after it passes a test.</p>
-        <div class="explain"><strong>ポイント：</strong>PraisonAI、完全オフライン動作のPythonエージェント基盤<br><strong>要約：</strong>PraisonAIは完全オフラインで動くオープンソースのPythonエージェント基盤で、規制の厳しいチームや自前環境でのAI利用を想定する。各タスクはテストを通過した後にのみ自分のAIへ移される仕組み。</div>
-        <p class="meta">スター <span class="num">9,887</span></p>
-        <div class="bar"><i style="width:44%"></i></div>
-        <a href="https://github.com/MervinPraison/PraisonAI" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
-        <h4>GitHub - livekit/agents: A framework for building realtime voice AI agents 🤖🎙️📹 · GitHub</h4>
-        <p>The <strong>Agent Framework</strong> is designed for building realtime, programmable participants that run on servers.</p>
-        <div class="explain"><strong>ポイント：</strong>LiveKit Agents、リアルタイム音声AIエージェント構築基盤<br><strong>要約：</strong>LiveKitのAgent Frameworkは、サーバー上で動くリアルタイムかつプログラム可能な参加者を構築するための枠組み。リアルタイム音声AIエージェントの開発に向けて提供されている。</div>
-        <p class="meta">スター <span class="num">15,536</span></p>
-        <div class="bar"><i style="width:69%"></i></div>
-        <a href="https://github.com/livekit/agents" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
-        <h4>GitHub - martimfasantos/ai-agents-frameworks: The ultimate playground to learn, experiment with, and compare modern open-source AI agent frameworks — from basics to production-ready setups. · GitHub</h4>
-        <p>The ultimate playground to learn, experiment with, and compare <strong>modern open-source AI agent frameworks</strong> — from basics to production-ready setups.</p>
-        <div class="explain"><strong>ポイント：</strong>AIエージェント基盤を比較・実験できる学習用リポジトリ<br><strong>要約：</strong>主要なオープンソースAIエージェント基盤を学び、試し、比較するための実験場として公開されている。初歩的な使い方から本番運用向けの構成までを対象にしている。</div>
-        <p class="meta">スター <span class="num">664</span></p>
-        <div class="bar"><i style="width:6%"></i></div>
-        <a href="https://github.com/martimfasantos/ai-agents-frameworks" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
-        <h4>GitHub - aloth/awesome-ai-agents: A curated list of AI agent frameworks, tools, platforms, research papers, and resources · GitHub</h4>
-        <p>Forks: Mastra — <strong>TypeScript-first AI agent framework</strong> with workflows, RAG, and integrations.</p>
-        <div class="explain"><strong>ポイント：</strong>awesome-ai-agents、エージェント基盤・ツールを厳選一覧<br><strong>要約：</strong>AIエージェントの基盤、ツール、プラットフォーム、研究論文、各種リソースを厳選してまとめたリスト。ワークフローやRAG、各種連携を備えたTypeScript製のMastraなども例として挙がる。</div>
-        <p class="meta">スター <span class="num">120</span></p>
-        <div class="bar"><i style="width:6%"></i></div>
-        <a href="https://github.com/aloth/awesome-ai-agents" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
-        <h4>GitHub - vercel/eve: The Open Framework for Building Agents · GitHub</h4>
-        <p><strong>eve is a filesystem-first framework for durable AI agents</strong>. Core agent capabilities live in conventional locations, so projects are easier…</p>
-        <div class="explain"><strong>ポイント：</strong>Vercelのeve、ファイルシステム中心の耐久型エージェント基盤<br><strong>要約：</strong>Vercelのeveは、耐久性を持つAIエージェントのためのファイルシステム優先のフレームワーク。中核機能を慣例的な配置に置くことで、プロジェクトを扱いやすい設計にしている。</div>
-        <p class="meta">スター <span class="num">6,241</span></p>
-        <div class="bar"><i style="width:28%"></i></div>
-        <a href="https://github.com/vercel/eve" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
-        <h4>agentic-framework · GitHub Topics · GitHub</h4>
-        <p><strong>FrontierAgent, our agent framework</strong>, open-sourced alongside it — native command-line TUI, ReAct and Agent Team modes, one command on macOS and Linux…</p>
-        <div class="explain"><strong>ポイント：</strong>FrontierAgent公開、CLIのTUIとReAct/Agent Team搭載<br><strong>要約：</strong>agentic-frameworkトピックで、エージェント基盤のFrontierAgentがオープンソース公開されたことが示されている。コマンドラインのTUIとReAct・Agent Teamの各モードを備え、macOSとLinuxで1コマンドで動く。</div>
+        <h4>30 Best AI Agents GitHub Repos (December 2026)</h4>
+        <p>The best open-source AI agent frameworks and tools on GitHub, ranked daily by stars and measured momentum — build LLM agents that plan, call tools and ship.</p>
+        <div class="explain"><strong>ポイント：</strong>GitHubで毎日ランキングされるAIエージェントおすすめ30選<br><strong>要約：</strong>この記事は、GitHub上のオープンソースAIエージェントのフレームワークとツールを、スター数と勢いで毎日ランキングして紹介する。計画立案やツール呼び出しを行い、業務を遂行するLLMエージェントの構築に役立つ。</div>
         <p class="meta">スター: ?</p>
-        <a href="https://github.com/topics/agentic-framework" target="_blank">GitHubを開く</a>
+        <a href="https://findarepo.com/categories/ai-agents/" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
-        <h4>GitHub - VoltAgent/voltagent: AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework · GitHub</h4>
-        <p>With the <strong>open-source framework, you can build intelligent agents</strong> with memory, tools, and multi-step workflows while connecting to any AI provider.</p>
-        <div class="explain"><strong>ポイント：</strong>VoltAgent、記憶とツールを備えたTS製エージェント基盤<br><strong>要約：</strong>VoltAgentはオープンソースのTypeScript製エージェント基盤の上に構築されたAIエージェント開発プラットフォーム。記憶やツール、多段階ワークフローを備え、任意のAIプロバイダーに接続できる。</div>
-        <p class="meta">スター <span class="num">11,099</span></p>
-        <div class="bar"><i style="width:49%"></i></div>
-        <a href="https://github.com/voltagent/voltagent" target="_blank">GitHubを開く</a>
+        <h4>Top 10 AI Agent Orchestration Frameworks on GitHub</h4>
+        <p>Compare the top open-source AI agent orchestration frameworks on GitHub in 2026, from LangGraph and CrewAI to Google ADK.</p>
+        <div class="explain"><strong>ポイント：</strong>AIエージェント編成フレームワークの上位10選を2026年に比較<br><strong>要約：</strong>2026年のGitHub上のオープンソースAIエージェント編成フレームワークを比較した記事。LangGraphやCrewAI、Google ADKなどを並べて特徴を整理している。</div>
+        <p class="meta">スター: ?</p>
+        <a href="https://opendatascience.com/ai-agent-orchestration-frameworks-github/" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
+        <h4>GitHub Copilot | Microsoft Learn</h4>
+        <p>Microsoft Agent Framework supports creating agents that use the GitHub Copilot SDK as their backend. GitHub Copilot agents provide access to powerful coding-oriented AI capabilities, including shell c</p>
+        <div class="explain"><strong>ポイント：</strong>Agent FrameworkがGitHub Copilot SDKに対応<br><strong>要約：</strong>Microsoft Agent Frameworkは、GitHub Copilot SDKをバックエンドにしたエージェントを作成できる。シェルコマンドの実行など、コーディング向けの強力なAI機能にアクセスできる。</div>
+        <p class="meta">スター: ?</p>
+        <a href="https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/agent-services/github-copilot" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
+        <h4>Top 13 Open-Source Agentic AI Frameworks</h4>
+        <p>Loading the framework once when the application starts and keeping the process running removes it. Agentic frameworks vs AI coding agents To see what a framework changes compared with an AI coding age</p>
+        <div class="explain"><strong>ポイント：</strong>オープンソースのエージェント型AIフレームワーク13選を解説<br><strong>要約：</strong>アプリ起動時にフレームワークを一度読み込み、プロセスを動かし続ける方式などを解説している。エージェント型フレームワークとAIコーディングエージェントの違いも整理した。</div>
+        <p class="meta">スター: ?</p>
+        <a href="https://aimultiple.com/agentic-frameworks" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
+        <h4>Agent Framework documentation | Microsoft Learn</h4>
+        <p>Agent Framework documentation. Agent Framework documentation Learn to build robust, future-proof Agentic AI solutions that evolve with technological advancements.</p>
+        <div class="explain"><strong>ポイント：</strong>Microsoft Agent Frameworkの公式ドキュメント公開<br><strong>要約：</strong>Microsoft LearnがAgent Frameworkの公式ドキュメントを公開し、構築方法を解説している。技術の進化に合わせて発展するエージェント型AIを堅牢に作れるとしている。</div>
+        <p class="meta">スター: ?</p>
+        <a href="https://learn.microsoft.com/en-us/agent-framework/" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
+        <h4>10 Best Open-Source AI Agent Repositories on GitHub (2026)</h4>
+        <p>BuildLadder Blog 10 Golden GitHub Repositories for Building AI Agents in 2026 A practical comparison of the strongest open-source frameworks and tools for building, orchestrating, and operating AI age</p>
+        <div class="explain"><strong>ポイント：</strong>有力なAIエージェント構築向けGitHubリポジトリ10選<br><strong>要約：</strong>BuildLadderのブログが、AIエージェントの構築・編成・運用に使える有力なオープンソースのフレームワークとツールを実用的に比較した。実際にAIエージェントを組む際の選択肢を整理している。</div>
+        <p class="meta">スター: ?</p>
+        <a href="https://buildladder.com/blog/best-open-source-ai-agent-repositories" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
+        <h4>AI Agent Frameworks Comparison 2026: Complete Guide - GitHub Gist</h4>
+        <p>The AI agent landscape in 2026 is crowded. Every week there is a new framework claiming to "automate everything." Most comparisons out there are written by the framework authors themselves. This one i</p>
+        <div class="explain"><strong>ポイント：</strong>作者自身ではなく第三者が書いたAIエージェント基盤比較2026<br><strong>要約：</strong>2026年のAIエージェント市場は混雑し、毎週「何でも自動化する」と謳う新フレームワークが登場している。この比較記事は、フレームワークの作者自身ではなく第三者が書いた点を特徴としている。</div>
+        <p class="meta">スター: ?</p>
+        <a href="https://gist.github.com/manduks/bb0a93c1e0eb21bc718a78ffdcefdc95" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
+        <h4>Top 10 Open Source AI Agent Frameworks 2026</h4>
+        <p>The 10 best open source AI agent frameworks in 2026. LangGraph, CrewAI, AutoGen, OpenHands and more—GitHub stats, features and use cases compared.</p>
+        <div class="explain"><strong>ポイント：</strong>2026年版オープンソースAIエージェントフレームワーク10選<br><strong>要約：</strong>2026年に有力視されるオープンソースのAIエージェント基盤を、GitHubの統計や機能、用途で比較した記事。LangGraph、CrewAI、AutoGen、OpenHandsなど10本を並べている。</div>
+        <p class="meta">スター: ?</p>
+        <a href="https://agdex.ai/blog/top-10-open-source-ai-agent-frameworks-2026" target="_blank">GitHubを開く</a>
       </div>
     </div>
   </div>
@@ -294,45 +288,45 @@ li::marker{ color:var(--accent); }
       <div class="card">
         <h4>GitHub - github/github-mcp-server: GitHub's official MCP Server · GitHub</h4>
         <p>If you don&#x27;t have Docker, you can use go build to build the binary in the <strong>cmd/github-mcp-server directory</strong>, and use the github-mcp-server stdio command…</p>
-        <div class="explain"><strong>ポイント：</strong>GitHub公式MCPサーバー、Docker無しでもgo buildで構築<br><strong>要約：</strong>GitHubが公式提供するMCPサーバーのリポジトリ。Dockerが無くてもcmd/github-mcp-server内でgo buildし、stdioコマンドで起動できる。</div>
-        <p class="meta">スター <span class="num">35,101</span></p>
+        <div class="explain"><strong>ポイント：</strong>GitHub公式MCPサーバー、Docker無しならGoでビルド<br><strong>要約：</strong>GitHub公式のMCPサーバーは、Dockerが無い環境ではcmd/github-mcp-serverでgo buildしてバイナリを作成する。生成したバイナリはstdioコマンドとして使う。</div>
+        <p class="meta">スター <span class="num">35,124</span></p>
         <div class="bar"><i style="width:35%"></i></div>
         <a href="https://github.com/github/github-mcp-server" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
-        <h4>GitHub - modelcontextprotocol/servers: Model Context Protocol Reference Servers · GitHub</h4>
-        <p>This repository is a collection of reference implementations for the Model Context Protocol (<strong>MCP</strong>), as well as references to…</p>
-        <div class="explain"><strong>ポイント：</strong>MCPのリファレンス実装を集約した公式GitHubリポジトリ<br><strong>要約：</strong>Model Context Protocol（MCP）のリファレンス実装を集めたリポジトリ。実装の手本に加え、各種リファレンスへの参照リンクもあわせて掲載している。</div>
-        <p class="meta">スター <span class="num">92,695</span></p>
-        <div class="bar"><i style="width:94%"></i></div>
-        <a href="https://github.com/modelcontextprotocol/servers" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
         <h4>GitHub - punkpeye/awesome-mcp-servers: A collection of MCP servers. · GitHub</h4>
-        <p>tadas-github/a2asearch-mcp tadas-github/a2asearch-mcp MCP server ☁️ - <strong>Search a directory of MCP servers</strong>, AI agents, CLI tools and agent…</p>
-        <div class="explain"><strong>ポイント：</strong>MCPサーバーを集めたawesome-mcp-servers<br><strong>要約：</strong>様々なMCPサーバーをまとめたGitHubリポジトリ。掲載例のa2asearch-mcpは、MCPサーバーやAIエージェント、CLIツールのディレクトリを検索するサーバー。</div>
-        <p class="meta">スター <span class="num">98,992</span></p>
+        <p>tadas-github/a2asearch-mcp tadas-github/a2asearch-mcp MCP server ☁️ - <strong>Search a directory of MCP servers, AI agents, CLI tools and agent</strong>…</p>
+        <div class="explain"><strong>ポイント：</strong>MCPサーバーを集めたawesome-mcp-servers<br><strong>要約：</strong>punkpeye氏のリポジトリは、各種MCPサーバーをまとめたawesomeリスト。MCPサーバーやAIエージェント、CLIツールを検索できるa2asearch-mcpなどが掲載されている。</div>
+        <p class="meta">スター <span class="num">99,027</span></p>
         <div class="bar"><i style="width:100%"></i></div>
         <a href="https://github.com/punkpeye/awesome-mcp-servers" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
         <h4>MCP Registry | GitHub · GitHub</h4>
         <p>If you don&#x27;t have Docker, you can use go build to build the binary in the <strong>cmd/github-mcp-server directory</strong>, and use the github-mcp-server stdio command…</p>
-        <div class="explain"><strong>ポイント：</strong>GitHubのMCPレジストリ、Docker不要の構築手順も<br><strong>要約：</strong>GitHub MCPレジストリのページでMCPサーバーの入手方法を案内。Dockerが無い場合はcmd/github-mcp-serverでgo buildし、stdioコマンドで起動する。</div>
+        <div class="explain"><strong>ポイント：</strong>GitHubのMCPレジストリページ、Docker無しの導入手順<br><strong>要約：</strong>GitHubのMCPレジストリのページでは、Dockerが無い場合にcmd/github-mcp-serverでgo buildしてバイナリを作る方法を示す。作ったバイナリをstdioコマンドとして使う。</div>
         <p class="meta">スター: ?</p>
         <a href="https://github.com/mcp/github/github-mcp-server" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
         <h4>MCP Registry · Connect Agents to tools · GitHub</h4>
         <p>A faster, safer way to build with AI: the <strong>GitHub MCP Registry centralizes MCP servers</strong> for effortless discovery, integration, and open collaboration.</p>
-        <div class="explain"><strong>ポイント：</strong>GitHub MCPレジストリ、MCPサーバーを一元集約し発見を効率化<br><strong>要約：</strong>GitHub MCPレジストリは、MCPサーバーを一元的に集約する仕組み。AIエージェントとツールの接続を、発見・統合・オープンな協働でより速く安全にすると謳う。</div>
+        <div class="explain"><strong>ポイント：</strong>GitHub MCPレジストリ、MCPサーバーを集約し発見を容易に<br><strong>要約：</strong>GitHub MCP Registryは、MCPサーバーを一元管理し、発見や統合、オープンな協働を容易にする仕組み。AIでより速く安全に開発するための基盤と位置づけられている。</div>
         <p class="meta">スター: ?</p>
         <a href="https://github.com/mcp" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
+        <h4>GitHub - modelcontextprotocol/servers: Model Context Protocol Reference Servers · GitHub</h4>
+        <p>This repository is a collection of reference implementations for the Model Context Protocol (<strong>MCP</strong>), as well as references to…</p>
+        <div class="explain"><strong>ポイント：</strong>MCP公式のserversリポジトリ、参照実装サーバーを公開<br><strong>要約：</strong>modelcontextprotocol/serversは、Model Context Protocol（MCP）の参照実装を集めたリポジトリ。あわせて関連する参照資料なども掲載している。</div>
+        <p class="meta">スター <span class="num">92,724</span></p>
+        <div class="bar"><i style="width:94%"></i></div>
+        <a href="https://github.com/modelcontextprotocol/servers" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
         <h4>GitHub - chatmcp/mcpso: directory for Awesome MCP Servers · GitHub</h4>
         <p><strong>directory for Awesome MCP Servers</strong>. Contribute to chatmcp/mcpso development by creating an account on GitHub.</p>
-        <div class="explain"><strong>ポイント：</strong>Awesome MCPサーバーのディレクトリを公開するmcpso<br><strong>要約：</strong>mcpsoはAwesomeなMCPサーバーを集めたディレクトリのGitHubリポジトリ。開発への参加にはアカウント作成が必要と案内している。</div>
+        <div class="explain"><strong>ポイント：</strong>chatmcp/mcpso、Awesome MCP Serversのディレクトリ<br><strong>要約：</strong>chatmcp氏のmcpsoは、Awesome MCP Serversのディレクトリを提供するリポジトリ。GitHubアカウントを作成して開発に参加できると案内している。</div>
         <p class="meta">スター <span class="num">2,124</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/chatmcp/mcpso" target="_blank">GitHubを開く</a>
@@ -340,31 +334,31 @@ li::marker{ color:var(--accent); }
       <div class="card">
         <h4>GitHub - VoltAgent/official-mcp-servers: A curated directory of 460+ official MCP servers from the companies behind the products. No unofficial forks, no abandoned projects. · GitHub</h4>
         <p><strong>A curated directory of 460+ official MCP servers</strong> from the companies behind the products. No unofficial forks, no abandoned projects.</p>
-        <div class="explain"><strong>ポイント：</strong>製品元企業の460超の公式MCPサーバーを厳選したディレクトリ<br><strong>要約：</strong>VoltAgentが、製品元企業の公式MCPサーバー460超を厳選掲載したリポジトリ。非公式フォークや放置されたプロジェクトは含めないと明記している。</div>
-        <p class="meta">スター <span class="num">437</span></p>
+        <div class="explain"><strong>ポイント：</strong>VoltAgent、460以上の公式MCPサーバーを厳選掲載<br><strong>要約：</strong>VoltAgentのofficial-mcp-serversは、製品企業が提供する460以上の公式MCPサーバーを厳選して掲載。非公式フォークや放置されたプロジェクトは含めないとしている。</div>
+        <p class="meta">スター <span class="num">438</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/VoltAgent/official-mcp-servers" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
         <h4>GitHub MCP Server | Awesome MCP Servers</h4>
         <p>If you don&#x27;t have Docker, you can use go build to build the binary in the <strong>cmd/github-mcp-server directory</strong>, and use the github-mcp-server stdio command…</p>
-        <div class="explain"><strong>ポイント：</strong>Awesome MCP ServersでGitHub MCPサーバーを紹介するページ<br><strong>要約：</strong>Awesome MCP ServersでGitHub MCPサーバーを紹介するページ。Dockerが無い場合はcmd/github-mcp-serverでgo buildし、stdioコマンドで使える。</div>
+        <div class="explain"><strong>ポイント：</strong>Awesome MCP Serversで紹介されるGitHub MCPサーバー<br><strong>要約：</strong>Awesome MCP Servers上のGitHub MCP Server紹介では、Dockerが無い場合のgo build手順を案内。cmd/github-mcp-serverディレクトリでビルドし、stdioコマンドとして利用する。</div>
         <p class="meta">スター: ?</p>
         <a href="https://mcpservers.org/servers/asifdotpy/github-mcp-server-asifdotpy" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
         <h4>How to find, install, and manage MCP servers with the GitHub MCP Registry - The GitHub Blog</h4>
         <p>Add vetted MCP servers (internal + external) to your registry. <strong>Point GitHub Enterprise settings to that registry endpoint</strong>.</p>
-        <div class="explain"><strong>ポイント：</strong>GitHub MCPレジストリでサーバーの発見・導入・管理を解説<br><strong>要約：</strong>GitHub公式ブログがMCPレジストリでのサーバー発見・導入・管理を解説。検証済みの内外サーバーを追加し、GitHub Enterpriseの設定をそのエンドポイントに向ける手順を示す。</div>
+        <div class="explain"><strong>ポイント：</strong>GitHubブログがMCPレジストリの見つけ方と管理方法を解説<br><strong>要約：</strong>GitHubブログが、GitHub MCP RegistryでMCPサーバーを見つけ、導入し、管理する方法を解説。検証済みサーバーを登録し、GitHub Enterpriseの設定をそのレジストリのエンドポイントに向ける。</div>
         <p class="meta">スター: ?</p>
         <a href="https://blog.github.com/ai-and-ml/generative-ai/how-to-find-install-and-manage-mcp-servers-with-the-github-mcp-registry/" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
-        <h4>Meet the GitHub MCP Registry: The fastest way to discover MCP Servers - The GitHub Blog</h4>
-        <p>The MCP Registry launches with a <strong>curated directory of MCP servers</strong> from leading partners and the open source community.</p>
-        <div class="explain"><strong>ポイント：</strong>GitHub MCPレジストリ登場、厳選MCPサーバーを公開<br><strong>要約：</strong>GitHubがMCPレジストリを公開し、主要パートナーやオープンソースコミュニティ提供のMCPサーバーを集めた厳選ディレクトリを備える。MCPサーバーを最短で見つける手段だと位置づけている。</div>
+        <h4>r/mcpserver on Reddit: GitHub MCP Server: Overview and Setup Guide</h4>
+        <p>Navigate to the <strong>cmd/github-mcp-server directory</strong>. Use Go to compile the binary: bash go build -o github-mcp-server</p>
+        <div class="explain"><strong>ポイント：</strong>RedditでGitHub MCPサーバーの概要と設定手順を解説<br><strong>要約：</strong>Redditのr/mcpserver投稿は、GitHub MCPサーバーの概要と設定手順を紹介。cmd/github-mcp-serverでgo build -o github-mcp-serverを実行しバイナリを作る。</div>
         <p class="meta">スター: ?</p>
-        <a href="https://blog.github.com/ai-and-ml/github-copilot/meet-the-github-mcp-registry-the-fastest-way-to-discover-mcp-servers/" target="_blank">GitHubを開く</a>
+        <a href="https://www.reddit.com/r/mcpserver/comments/1jvsyre/github_mcp_server_overview_and_setup_guide/" target="_blank">GitHubを開く</a>
       </div>
     </div>
   </div>
@@ -374,79 +368,80 @@ li::marker{ color:var(--accent); }
       <div class="card">
         <h4>GitHub - kavyansh1275-spec/AI-Workflow-Orchestrator: AI-powered workflow orchestrator that understands natural-language requests, breaks them into tasks, selects the best automation platform (Make, Zapier, or n8n), connects required integrations, generates workflows, validates them, and eventually deploys them automatically. · GitHub</h4>
         <p><strong>AI</strong>-powered <strong>workflow orchestrator</strong> that understands natural-language requests, breaks them into tasks, selects the best automation platform (Make, Zapier…</p>
-        <div class="explain"><strong>ポイント：</strong>自然言語の依頼からワークフローを自動生成するOSSフレームワーク<br><strong>要約：</strong>GitHubで公開されたAIワークフロー基盤は、自然言語の依頼をタスクに分解し、Make・Zapier・n8nから最適な自動化基盤を選んで連携を組み、生成したワークフローを検証したうえで自動デプロイまで目指す。</div>
+        <div class="explain"><strong>ポイント：</strong>自然言語の依頼を分解しMake/Zapier/n8nを選ぶOSS<br><strong>要約：</strong>自然言語の依頼をタスクに分解し、Make・Zapier・n8nから最適な自動化基盤を選ぶOSS。必要な連携を接続してワークフローを生成・検証し、最終的な自動デプロイまで行う。</div>
         <p class="meta">スター <span class="num">0</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/kavyansh1275-spec/AI-Workflow-Orchestrator" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
-        <h4>GitHub - callstackincubator/flows-ai: Run AI workflows with TypeScript & Vercel AI SDK · GitHub</h4>
-        <p><strong>A lightweight, type-safe AI workflow orchestrator</strong> inspired by Anthropic&#x27;s agent patterns. Built on top of Vercel AI SDK.</p>
-        <div class="explain"><strong>ポイント：</strong>TypeScriptとVercel AI SDKで動くワークフロー基盤<br><strong>要約：</strong>callstackincubatorがflows-aiを公開した。Anthropicのエージェント設計に着想を得た型安全で軽量なオーケストレーターで、Vercel AI SDK上に構築されている。</div>
-        <p class="meta">スター <span class="num">257</span></p>
-        <div class="bar"><i style="width:10%"></i></div>
-        <a href="https://github.com/callstackincubator/flows-ai" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
-        <h4>GitHub - synergycodes/workflowbuilder: Workflow orchestration framework for your product, open source: a white-label React workflow builder, durable execution on your own Temporal, human approval steps for AI agents, and a live view of every run. · GitHub</h4>
-        <p>…a white-label React workflow builder, durable execution on your own Temporal, <strong>human approval steps for AI agents</strong>, and a live view of every run.</p>
-        <div class="explain"><strong>ポイント：</strong>自前Temporal上で動くReact製ワークフロービルダー<br><strong>要約：</strong>synergycodesのworkflowbuilderは、ホワイトラベル可能なReact製ビルダーと自社Temporal上での永続実行を提供する。AIエージェント向けの人間承認ステップと実行状況のライブ表示も備える。</div>
-        <p class="meta">スター <span class="num">461</span></p>
-        <div class="bar"><i style="width:18%"></i></div>
-        <a href="https://github.com/synergycodes/workflowbuilder" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
-        <h4>What is AI Orchestration? · GitHub · GitHub</h4>
-        <p>A place to version and store agent logic · A mechanism for human-in-the-loop review · <strong>An execution layer that triggers on events</strong></p>
-        <div class="explain"><strong>ポイント：</strong>AIオーケストレーションの中核となる構成要素3点を整理した解説<br><strong>要約：</strong>GitHub上の解説は、AIオーケストレーションの中核として、エージェントのロジックを版管理して保存する場、人間が確認する仕組み、イベントを契機に動く実行層の3点を挙げる。</div>
-        <p class="meta">スター: ?</p>
-        <a href="https://github.com/resources/articles/what-is-ai-orchestration" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
-        <h4>GitHub - Akash-savanth/AI-Workflow-Orchestrator: AI-assisted workflow orchestration with FastAPI, SQLite, Ollama, automated tests, and CI/CD. · GitHub</h4>
-        <p>An <strong>AI</strong>-assisted <strong>workflow</strong> and case management application built with Python, FastAPI, SQLite, and Ollama.</p>
-        <div class="explain"><strong>ポイント：</strong>FastAPI・Ollamaで作るAI支援ワークフロー管理アプリ<br><strong>要約：</strong>Akash-savanthのAI-Workflow-Orchestratorは、PythonとFastAPI、SQLite、Ollamaで構築したAI支援のワークフローおよびケース管理アプリで、自動テストとCI/CDを備える。</div>
-        <p class="meta">スター <span class="num">0</span></p>
-        <div class="bar"><i style="width:6%"></i></div>
-        <a href="https://github.com/Akash-savanth/AI-Workflow-Orchestrator" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
         <h4>GitHub - ravinderji/ai-workflow-orchestrator-docs: A lightweight, Spring Boot–friendly plugin framework** to orchestrate complex AI workflows — integrating multiple LLMs, tools, and [MCP (Model Context Protocol)](https://modelcontextprotocol.io/) services with zero boilerplate · GitHub</h4>
         <p><strong>A lightweight, Spring Boot–friendly plugin framework to orchestrate complex AI workflows</strong> — integrating multiple LLMs, tools, and MCP (Model Context…</p>
-        <div class="explain"><strong>ポイント：</strong>Spring Boot向けのAIワークフロー用プラグイン基盤<br><strong>要約：</strong>ravinderjiが公開したフレームワークは、複数のLLMやツール、MCPサービスを組み合わせるAIワークフローを、Spring Boot上でほとんど定型記述なしに編成できるようにする。</div>
+        <div class="explain"><strong>ポイント：</strong>Spring Boot向けにLLM・MCP連携を薄い記述で束ねる枠組み<br><strong>要約：</strong>Spring Bootで扱いやすい軽量なプラグイン基盤として公開されたOSS。複数のLLMやツール、MCPサービスをボイラープレートなしで統合し、複雑なAIワークフローを編成できる。</div>
         <p class="meta">スター <span class="num">0</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/ravinderji/ai-workflow-orchestrator-docs" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
+        <h4>GitHub - callstackincubator/flows-ai: Run AI workflows with TypeScript & Vercel AI SDK · GitHub</h4>
+        <p><strong>A lightweight, type-safe AI workflow orchestrator</strong> inspired by Anthropic&#x27;s agent patterns. Built on top of Vercel AI SDK.</p>
+        <div class="explain"><strong>ポイント：</strong>TypeScriptとVercel AI SDKで組む型安全なAIワークフロー基盤<br><strong>要約：</strong>Vercel AI SDK上に構築された軽量かつ型安全なAIワークフロー編成ライブラリ。Anthropicのエージェント設計パターンに着想を得て、TypeScriptでフローを記述できる。</div>
+        <p class="meta">スター <span class="num">257</span></p>
+        <div class="bar"><i style="width:10%"></i></div>
+        <a href="https://github.com/callstackincubator/flows-ai" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
+        <h4>GitHub - Akash-savanth/AI-Workflow-Orchestrator: AI-assisted workflow orchestration with FastAPI, SQLite, Ollama, automated tests, and CI/CD. · GitHub</h4>
+        <p>An <strong>AI</strong>-assisted <strong>workflow</strong> and case management application built with Python, FastAPI, SQLite, and Ollama.</p>
+        <div class="explain"><strong>ポイント：</strong>FastAPI・SQLite・Ollamaで作るAI支援ワークフロー管理アプリ<br><strong>要約：</strong>PythonのFastAPI、SQLite、Ollamaを用いたAI支援のワークフロー兼ケース管理アプリ。自動テストとCI/CDを備えた構成でGitHub上に公開されている。</div>
+        <p class="meta">スター <span class="num">0</span></p>
+        <div class="bar"><i style="width:6%"></i></div>
+        <a href="https://github.com/Akash-savanth/AI-Workflow-Orchestrator" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
         <h4>GitHub - andyrewlee/awesome-agent-orchestrators: List of agent orchestrators · GitHub</h4>
         <p><strong>Mastra - TypeScript framework for building and orchestrating AI agents and workflows</strong>, with memory, tools, evals, and MCP support.</p>
-        <div class="explain"><strong>ポイント：</strong>エージェントオーケストレーターを集めたGitHub公開リスト<br><strong>要約：</strong>andyrewleeのawesome-agent-orchestratorsはエージェント編成ツールの一覧で、例としてメモリやツール、評価、MCP対応を備えたTypeScript製のMastraを紹介している。</div>
-        <p class="meta">スター <span class="num">2,563</span></p>
+        <div class="explain"><strong>ポイント：</strong>エージェント編成ツールを集めたawesomeリスト、Mastraら収録<br><strong>要約：</strong>AIエージェントやワークフローを編成するツールを集めたキュレーションリスト。メモリやツール、評価、MCP対応を備えたTypeScript製フレームワークMastraなどが紹介されている。</div>
+        <p class="meta">スター <span class="num">2,567</span></p>
         <div class="bar"><i style="width:100%"></i></div>
         <a href="https://github.com/andyrewlee/awesome-agent-orchestrators" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
-        <h4>What is AI Agent Orchestration? · GitHub · GitHub</h4>
-        <p>It’s the layer where you define the logic of your agent-driven pipeline: which agents run when, what conditions they check, and how…</p>
-        <div class="explain"><strong>ポイント：</strong>AIエージェント編成が担う役割を整理したGitHub上の解説<br><strong>要約：</strong>GitHub上の解説は、エージェント駆動のパイプラインで、どのエージェントをいつ動かし、どんな条件を確認し、どう連携させるかのロジックを定義する層だと説明している。</div>
+        <h4>What is AI Orchestration? · GitHub · GitHub</h4>
+        <p>A place to version and store agent logic · A mechanism for human-in-the-loop review · <strong>An execution layer that triggers on events</strong></p>
+        <div class="explain"><strong>ポイント：</strong>AIオーケストレーションの構成要素を整理した解説<br><strong>要約：</strong>AIオーケストレーションに必要な要素を整理した解説。エージェントのロジックを版管理して保存する仕組み、人間が確認するレビュー工程、イベントで起動する実行層を挙げている。</div>
         <p class="meta">スター: ?</p>
-        <a href="https://github.com/resources/articles/what-is-ai-agent-orchestration" target="_blank">GitHubを開く</a>
+        <a href="https://github.com/resources/articles/what-is-ai-orchestration" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
         <h4>GitHub - vikasPurushothaman/AI-Workflow-Orchestrator: A durable AI workflow orchestration platform built with Java, Spring Boot, MySQL, and React, featuring asynchronous execution, human approvals, retries, recovery, and AI-powered workflow nodes. · GitHub</h4>
         <p><strong>A durable AI workflow orchestration platform built with Java, Spring Boot, MySQL, and React</strong>, featuring asynchronous execution, human approvals…</p>
-        <div class="explain"><strong>ポイント：</strong>JavaとReactで構築する耐久型AIワークフロー基盤を公開<br><strong>要約：</strong>vikasPurushothamanのAI-Workflow-OrchestratorはJavaとSpring Boot、MySQL、Reactで構築され、非同期実行や人間の承認、再試行と復旧、AIによるワークフローノードを備える。</div>
+        <div class="explain"><strong>ポイント：</strong>Java・Spring Boot製、承認や再試行を備えたAIワークフロー基盤<br><strong>要約：</strong>JavaのSpring Boot、MySQL、Reactで構築した耐久性のあるAIワークフロー基盤。非同期実行や人間による承認、再試行と復旧、AI駆動のワークフローノードを備える。</div>
         <p class="meta">スター <span class="num">0</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/vikasPurushothaman/AI-Workflow-Orchestrator" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
-        <h4>GitHub Agentic Workflows</h4>
-        <p>Use Copilot, Claude, Codex or Antigravity to automatically triage issues, investigate failures and open pull requests across your repos.</p>
-        <div class="explain"><strong>ポイント：</strong>CopilotやClaudeでリポジトリ作業を自動化する仕組み<br><strong>要約：</strong>GitHub Agentic Workflowsは、CopilotやClaude、Codex、Antigravityを使い、複数リポジトリにわたり課題の振り分けや障害調査、プルリクエスト作成を自動で行う。</div>
+        <h4>GitHub - synergycodes/workflowbuilder: Workflow orchestration framework for your product, open source: a white-label React workflow builder, durable execution on your own Temporal, human approval steps for AI agents, and a live view of every run. · GitHub</h4>
+        <p>…a white-label React workflow builder, durable execution on your own Temporal, <strong>human approval steps for AI agents</strong>, and a live view of every run.</p>
+        <div class="explain"><strong>ポイント：</strong>自前Temporalで動かすホワイトラベル可能なReact製ワークフロー基盤<br><strong>要約：</strong>製品に組み込めるホワイトラベル仕様のReactワークフロービルダーを公開したOSS。自前のTemporal上で耐久実行し、AIエージェントへの人間承認ステップや各実行のライブ表示を提供する。</div>
+        <p class="meta">スター <span class="num">461</span></p>
+        <div class="bar"><i style="width:18%"></i></div>
+        <a href="https://github.com/synergycodes/workflowbuilder" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
+        <h4>GitHub - hoangsonww/AI-Agents-Orchestrator: 🪈 Intelligent orchestration system that coordinates multiple AI coding assistants (Claude, Codex, Gemini CLI, Copilot CLI) to collaborate on complex software development tasks via REPL or a Vue/Nuxt UI dashboard. Also includes an Agentic Team runtime with role-based multi-agent open communication & lead-gated final responses. · GitHub</h4>
+        <p>AI Coding Tools ships six independent systems in a single repository: <strong>The Orchestrator runs step-based workflows where AI agents execute tasks in</strong>…</p>
+        <div class="explain"><strong>ポイント：</strong>ClaudeやCodexなど複数のAIコーディング支援を協調させる編成系<br><strong>要約：</strong>Claude、Codex、Gemini CLI、Copilot CLIなど複数のAIコーディング支援を協調させ、複雑な開発作業を進める編成システム。REPLやVue/Nuxtのダッシュボードから操作でき、役割分担するマルチエージェント実行も備える。</div>
+        <p class="meta">スター <span class="num">103</span></p>
+        <div class="bar"><i style="width:6%"></i></div>
+        <a href="https://github.com/hoangsonww/AI-Agents-Orchestrator" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
+        <h4>What is AI Agent Orchestration? · GitHub · GitHub</h4>
+        <p>It’s the layer where you define the logic of your agent-driven pipeline: which agents run when, what conditions they check, and how…</p>
+        <div class="explain"><strong>ポイント：</strong>エージェントの実行順序や条件を定義する編成層の解説<br><strong>要約：</strong>AIエージェント編成を、エージェント駆動パイプラインの論理を定義する層として説明。どのエージェントがいつ動き、どんな条件を確認するかを決めるものだとしている。</div>
         <p class="meta">スター: ?</p>
-        <a href="https://github.github.com/gh-aw/" target="_blank">GitHubを開く</a>
+        <a href="https://github.com/resources/articles/what-is-ai-agent-orchestration" target="_blank">GitHubを開く</a>
       </div>
     </div>
   </div>
@@ -456,23 +451,15 @@ li::marker{ color:var(--accent); }
       <div class="card">
         <h4>GitHub - anhermon/awesome-agent-observability: Curated list of LLM and AI agent observability and evaluation tools: tracing, evals, LLM-as-judge, guardrails, OpenTelemetry GenAI, MCP. · GitHub</h4>
         <p><strong>Curated list of LLM and AI agent observability and evaluation tools: tracing, evals</strong>, LLM-as-judge, guardrails, OpenTelemetry GenAI, MCP.</p>
-        <div class="explain"><strong>ポイント：</strong>LLM・AIエージェントの可観測性と評価ツールを集めた厳選リスト<br><strong>要約：</strong>GitHubで公開された厳選リストで、LLMとAIエージェントの可観測性・評価ツールを網羅する。トレーシング、評価、LLM-as-judge、ガードレール、OpenTelemetry GenAI、MCPまで対象とする。</div>
-        <p class="meta">スター <span class="num">69</span></p>
+        <div class="explain"><strong>ポイント：</strong>LLM・AIエージェント可観測性ツールの厳選リスト公開<br><strong>要約：</strong>anhermon氏がGitHubで公開した厳選リスト。トレーシングや評価、LLM-as-judge、ガードレール、OpenTelemetry GenAI、MCPなど、AIエージェント向けの可観測性・評価ツールを一覧化している。</div>
+        <p class="meta">スター <span class="num">70</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/anhermon/awesome-agent-observability" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
-        <h4>GitHub - Arize-ai/phoenix: AI Observability & Evaluation · GitHub</h4>
-        <p>Arize Phoenix is <strong>Arize&#x27;s open-source AI observability platform designed for experimentation, evaluation, and troubleshooting</strong>.</p>
-        <div class="explain"><strong>ポイント：</strong>Arize Phoenix、実験・評価・トラブル対応向けのOSS可観測性基盤<br><strong>要約：</strong>Arizeが公開するオープンソースのAI可観測性プラットフォームで、実験・評価・トラブルシューティングを目的とする。AIアプリの挙動を計測し、問題の切り分けを支援する。</div>
-        <p class="meta">スター <span class="num">12,608</span></p>
-        <div class="bar"><i style="width:100%"></i></div>
-        <a href="https://github.com/Arize-ai/phoenix" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
         <h4>GitHub - dwvu0812/agent-observability: Production observability for an AI support agent — per-request tracing, token/cost/latency accounting, eval-as-dataset with LLM-as-judge, drift detection, versioned prompts · GitHub</h4>
         <p>…per-request tracing, token/cost/latency accounting, <strong>eval-as-dataset with LLM-as-judge</strong>, drift detection, versioned prompts - dwvu0812/agent-observa...</p>
-        <div class="explain"><strong>ポイント：</strong>AIサポートエージェント向けに本番可観測性を実装したリポジトリ<br><strong>要約：</strong>AIサポートエージェントの本番可観測性を実装したリポジトリで、リクエスト単位のトレーシングとトークン・コスト・レイテンシ計測を行う。LLM-as-judgeによる評価データセット化、ドリフト検知、プロンプト版管理も備える。</div>
+        <div class="explain"><strong>ポイント：</strong>AIサポートエージェント向け本番可観測性の実装例<br><strong>要約：</strong>dwvu0812氏がAIサポートエージェント向けの本番運用可観測性を公開。リクエスト単位のトレーシング、トークン・コスト・遅延の計測、LLM-as-judgeによる評価データセット化、ドリフト検出、プロンプトの版管理を備える。</div>
         <p class="meta">スター <span class="num">0</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/dwvu0812/agent-observability" target="_blank">GitHubを開く</a>
@@ -480,54 +467,61 @@ li::marker{ color:var(--accent); }
       <div class="card">
         <h4>GitHub - ankitkhare-joyent/agent-evals-observ: Agent evals and observability: OpenTelemetry GenAI tracing, Langfuse, offline/online evals, OpenBao secrets · GitHub</h4>
         <p><strong>Agent evals and observability: OpenTelemetry GenAI tracing</strong>, Langfuse, offline/online evals, OpenBao secrets</p>
-        <div class="explain"><strong>ポイント：</strong>OpenTelemetry GenAIとLangfuseによるエージェント評価・観測<br><strong>要約：</strong>OpenTelemetry GenAIのトレーシングとLangfuseを使い、AIエージェントの評価と可観測性を組み立てる構成例。オフライン・オンライン両面の評価と、OpenBaoによるシークレット管理を含む。</div>
+        <div class="explain"><strong>ポイント：</strong>OpenTelemetryとLangfuseでエージェント評価を構成<br><strong>要約：</strong>ankitkhare-joyent氏のリポジトリ。OpenTelemetry GenAIによるトレーシングとLangfuseを組み合わせ、オフライン・オンライン両方の評価を扱い、シークレット管理にはOpenBaoを用いる構成を示す。</div>
         <p class="meta">スター <span class="num">0</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/ankitkhare-joyent/agent-evals-observ" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
-        <h4>GitHub - JananiNaidu/agent-observability-platform: An end-to-end AI Agent Observability Platform for tracing multi-agent workflows, visualizing execution timelines, monitoring performance, and evaluating agent outputs using rule-based checks and LLM-as-a-judge. · GitHub</h4>
-        <p>…workflows, visualizing execution timelines, monitoring performance, and <strong>evaluating agent outputs using rule-based checks and LLM-as-a-judge</strong>.</p>
-        <div class="explain"><strong>ポイント：</strong>マルチエージェントの実行追跡・可視化・性能監視を行う観測基盤<br><strong>要約：</strong>マルチエージェントのワークフローをトレースし、実行タイムラインを可視化して性能を監視するエンドツーエンドの可観測性プラットフォーム。エージェント出力はルールベース検査とLLM-as-a-judgeで評価する。</div>
-        <p class="meta">スター <span class="num">0</span></p>
-        <div class="bar"><i style="width:6%"></i></div>
-        <a href="https://github.com/JananiNaidu/agent-observability-platform" target="_blank">GitHubを開く</a>
+        <h4>GitHub - Arize-ai/phoenix: AI Observability & Evaluation · GitHub</h4>
+        <p>Arize Phoenix is <strong>Arize&#x27;s open-source AI observability platform designed for experimentation, evaluation, and troubleshooting</strong>.</p>
+        <div class="explain"><strong>ポイント：</strong>Arize Phoenix、実験・評価・障害調査向けOSS基盤<br><strong>要約：</strong>Arizeが提供するオープンソースのAI可観測性プラットフォーム。実験、評価、トラブルシューティングを目的として設計されており、AIエージェントの挙動分析に用いられる。</div>
+        <p class="meta">スター <span class="num">12,618</span></p>
+        <div class="bar"><i style="width:100%"></i></div>
+        <a href="https://github.com/Arize-ai/phoenix" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
         <h4>GitHub - joshuali925/os-agent-observability-evals: Tutorial + runnable example for instrumenting, observing, and evaluating AI agents with the OpenSearch AI observability stack — across OpenAI, Anthropic, Bedrock, LangChain & LlamaIndex. · GitHub</h4>
         <p><strong>Tutorial + runnable example for instrumenting, observing, and evaluating AI agents with the OpenSearch AI observability stack</strong> — across OpenAI…</p>
-        <div class="explain"><strong>ポイント：</strong>OpenSearch基盤でAIエージェントを計装・観測・評価するチュートリアル<br><strong>要約：</strong>OpenSearchのAI可観測性スタックでAIエージェントを計装・観測・評価するチュートリアルと実行可能なサンプル。OpenAI、Anthropic、Bedrock、LangChain、LlamaIndexに対応する。</div>
+        <div class="explain"><strong>ポイント：</strong>OpenSearchでAIエージェントを計測・評価する教程<br><strong>要約：</strong>OpenSearchのAI可観測性スタックを使い、AIエージェントの計測・観測・評価を学ぶチュートリアルと実行可能なサンプル。OpenAI、Anthropic、Bedrock、LangChain、LlamaIndexに対応する。</div>
         <p class="meta">スター: ?</p>
         <a href="https://github.com/joshuali925/os-agent-observability-evals" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
         <h4>GitHub - ps48/os-agent-observability-evals: Tutorial + runnable example for instrumenting, observing, and evaluating AI agents with the OpenSearch AI observability stack — across OpenAI, Anthropic, Bedrock, LangChain & LlamaIndex. · GitHub</h4>
         <p><strong>Tutorial + runnable example for instrumenting, observing, and evaluating AI agents with the OpenSearch AI observability stack</strong> — across OpenAI…</p>
-        <div class="explain"><strong>ポイント：</strong>OpenSearch基盤のAIエージェント計装・観測・評価チュートリアル<br><strong>要約：</strong>説明文はid5のリポジトリと同一で、OpenSearchのAI可観測性スタックによるエージェントの計装・観測・評価チュートリアルと実行サンプルを提供する。対応先もOpenAI、Anthropic、Bedrock、LangChain、LlamaIndexで共通する。</div>
+        <div class="explain"><strong>ポイント：</strong>OpenSearch版エージェント評価チュートリアル（複製）<br><strong>要約：</strong>OpenSearchのAI可観測性スタックでAIエージェントを計測・観測・評価するチュートリアルと実行可能なサンプル。OpenAI、Anthropic、Bedrock、LangChain、LlamaIndexを対象とする点は同内容のリポジトリと共通。</div>
         <p class="meta">スター <span class="num">0</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/ps48/os-agent-observability-evals" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
+        <h4>GitHub - benchflow-ai/awesome-evals: A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow. · GitHub</h4>
+        <p>NEW · RagaAI Catalyst — RagaAI — https://github.com/raga-ai-hub/RagaAI-Catalyst · tool — <strong>OSS agent-observability + eval SDK</strong> with multi-agent…</p>
+        <div class="explain"><strong>ポイント：</strong>AIエージェント評価のリソース集awesome-evals<br><strong>要約：</strong>BenchFlowが維持する、AIエージェントの構築と評価のためのリソース集。論文、ブログ、講演、ツール、ベンチマークを掲載し、RagaAI CatalystなどのOSS評価SDKも紹介している。</div>
+        <p class="meta">スター <span class="num">1,067</span></p>
+        <div class="bar"><i style="width:8%"></i></div>
+        <a href="https://github.com/benchflow-ai/awesome-evals" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
         <h4>GitHub - jlebensold/awesome-agent-observability: Curated list of tools, standards, and platforms for LLM and AI-agent observability: OpenTelemetry GenAI conventions, tracing, evals, guardrails, gateways, and MCP tooling. · GitHub</h4>
         <p>Curated list of tools, standards, and platforms for LLM and AI-agent observability: <strong>OpenTelemetry GenAI conventions, tracing, evals</strong>, guardrails…</p>
-        <div class="explain"><strong>ポイント：</strong>LLM・AIエージェント可観測性のツール・標準・基盤をまとめた厳選集<br><strong>要約：</strong>LLMとAIエージェントの可観測性に関わるツール、標準、プラットフォームをまとめた厳選リスト。OpenTelemetry GenAI規約、トレーシング、評価、ガードレール、ゲートウェイ、MCPツールを扱う。</div>
+        <div class="explain"><strong>ポイント：</strong>可観測性のツール・標準・基盤をまとめた厳選リスト<br><strong>要約：</strong>jlebensold氏が公開した、LLM・AIエージェント可観測性のツール、標準、プラットフォームの一覧。OpenTelemetry GenAI規約、トレーシング、評価、ガードレール、ゲートウェイ、MCPツールを扱う。</div>
         <p class="meta">スター <span class="num">0</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/jlebensold/awesome-agent-observability" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
-        <h4>GitHub - eunomia-bpf/agentsight: lightweight system-level observability for AI Agents · GitHub</h4>
-        <p><strong>AgentSight is a local-first top/strace-like observability tool for AI agents</strong>. Application-level tools such as ...</p>
-        <div class="explain"><strong>ポイント：</strong>AIエージェント向け軽量なシステムレベル観測ツールAgentSight<br><strong>要約：</strong>AIエージェントをシステムレベルで観測する軽量ツールで、ローカル優先でtopやstraceのように振る舞う。アプリケーション層の計測ツールとは別の層から挙動を捉える。</div>
-        <p class="meta">スター <span class="num">824</span></p>
-        <div class="bar"><i style="width:7%"></i></div>
-        <a href="https://github.com/eunomia-bpf/agentsight" target="_blank">GitHubを開く</a>
+        <h4>AI Agents in Production: Observability & Evaluation | ai-agents-for-beginners</h4>
+        <p><strong>Observability</strong> gives us metrics, but evaluation is the process of analyzing that data (and performing tests) to determine how well an <strong>AI agent</strong> is performing and how it</p>
+        <div class="explain"><strong>ポイント：</strong>本番AIエージェントにおける可観測性と評価の解説<br><strong>要約：</strong>入門講座の一節で、本番運用するAIエージェントの可観測性と評価を解説。可観測性は指標を与えるもの、評価はそのデータを分析・テストして性能を判断する工程だと説明している。</div>
+        <p class="meta">スター: ?</p>
+        <a href="https://microsoft.github.io/ai-agents-for-beginners/10-ai-agents-production/" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
         <h4>GitHub - builderz-labs/agent-run: Open standard for agent observability. One schema for how AI agents report work. · GitHub</h4>
         <p>Open standard for agent observability. The durable value in AI agent infrastructure is <strong>data, provenance, protocols, and evals</strong>.</p>
-        <div class="explain"><strong>ポイント：</strong>AIエージェントの作業報告を1つのスキーマに統一する観測標準<br><strong>要約：</strong>AIエージェントが作業内容を報告する方法を1つのスキーマに定める、エージェント可観測性のオープン標準。エージェント基盤で長く価値が残るのはデータ、来歴、プロトコル、評価だとする立場を示す。</div>
+        <div class="explain"><strong>ポイント：</strong>作業報告を単一スキーマ化する標準agent-run<br><strong>要約：</strong>builderz-labsが提唱するエージェント可観測性のオープン標準。AIエージェントが作業をどう報告するかを一つのスキーマで定め、価値の源泉はデータや来歴、プロトコル、評価にあるとする。</div>
         <p class="meta">スター <span class="num">1</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/builderz-labs/agent-run" target="_blank">GitHubを開く</a>
@@ -540,7 +534,7 @@ li::marker{ color:var(--accent); }
       <div class="card">
         <h4>GitHub - hoodini/ai-agents-skills: 🧠 AI Agent Skills Repository - A curated collection of specialized skills for AI coding agents (Claude Code, GitHub Copilot, Cursor, Windsurf). Created by Yuval Avidani using GitHub Copilot via VS Code Insiders. · GitHub</h4>
         <p><strong>Installs 16 skills as one package</strong>: director (award-winning film + AI-production Bible, story-first workflow) · yuv-pilot (top-of-pyramid orchestrator)…</p>
-        <div class="explain"><strong>ポイント：</strong>Claude Codeなどに対応したAIエージェント向けスキル集が公開<br><strong>要約：</strong>Yuval Avidani氏がGitHub Copilotで作ったスキル集で、映画制作向けのdirectorや統率役のyuv-pilotなど16件を1パッケージで導入できる。Claude Code、GitHub Copilot、Cursor、Windsurfに対応する。</div>
+        <div class="explain"><strong>ポイント：</strong>AIコーディング向け16スキルを一括導入するGitHub公開リポジトリ<br><strong>要約：</strong>GitHubのhoodini/ai-agents-skillsは、Claude CodeやCursorなどAIコーディングツールに16スキルを1パッケージで導入できる。Yuval Avidani氏がGitHub Copilotで構築した。</div>
         <p class="meta">スター <span class="num">306</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/hoodini/ai-agents-skills" target="_blank">GitHubを開く</a>
@@ -548,7 +542,7 @@ li::marker{ color:var(--accent); }
       <div class="card">
         <h4>GitHub - TechSpokes/skill-base-template: Skill template for AI agents · GitHub</h4>
         <p>Skill Base <strong>Template</strong> is a public GitHub repository template by TechSpokes for creating structured, validated, releasable <strong>agent skill</strong> repositories from…</p>
-        <div class="explain"><strong>ポイント：</strong>AIエージェントのスキルを構造化して配布できるGitHubテンプレート<br><strong>要約：</strong>TechSpokesがGitHubで公開したテンプレートで、構造化・検証済みで配布可能なエージェントスキルのリポジトリを定型の構成から作れる。スキル作成の雛形を提供する。</div>
+        <div class="explain"><strong>ポイント：</strong>検証済みエージェントスキル用リポジトリを作る公開テンプレート<br><strong>要約：</strong>TechSpokesが公開したskill-base-templateは、構造化と検証、リリースまで想定したエージェントスキル用リポジトリを作れるGitHubテンプレートだ。粗い素材からでも再利用できるスキル群に整備できる。</div>
         <p class="meta">スター <span class="num">5</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/TechSpokes/skill-base-template" target="_blank">GitHubを開く</a>
@@ -556,7 +550,7 @@ li::marker{ color:var(--accent); }
       <div class="card">
         <h4>GitHub - The-AI-Directory-Company/agents-and-skills: 70+ AI agent templates and 55+ skill definitions for Claude Code, Cursor, Windsurf, and other AI coding tools. Community-maintained, MIT licensed. Follows the Agent Skills specification. · GitHub</h4>
         <p><strong>70+ AI agent templates and 55+ skill definitions</strong> for Claude Code, Cursor, Windsurf, and other AI coding tools. Community-maintained, MIT licensed.</p>
-        <div class="explain"><strong>ポイント：</strong>70以上のエージェント雛形と55以上のスキル定義を公開<br><strong>要約：</strong>The-AI-Directory-CompanyがClaude CodeやCursor、Windsurf向けに70以上のエージェントテンプレートと55以上のスキル定義を公開した。MITライセンスでコミュニティが維持し、Agent Skills仕様に従う。</div>
+        <div class="explain"><strong>ポイント：</strong>70超のエージェント雛形と55超のスキル定義を集めた公開リポジトリ<br><strong>要約：</strong>The AI Directory Companyは、Claude CodeやCursorに対応する70超のエージェントテンプレートと55超のスキル定義を公開した。MITライセンスでAgent Skills仕様に準拠する。</div>
         <p class="meta">スター <span class="num">5</span></p>
         <div class="bar"><i style="width:6%"></i></div>
         <a href="https://github.com/The-AI-Directory-Company/agents-and-skills" target="_blank">GitHubを開く</a>
@@ -564,56 +558,56 @@ li::marker{ color:var(--accent); }
       <div class="card">
         <h4>Template for Scalable Agent Skill Creation (Looking for Feedback) - Community - OpenAI Developer Community</h4>
         <p>So I made a <strong>public GitHub template for this: https://github.com/TechSpokes/skill-base-template</strong> The idea is simple: put rough source…</p>
-        <div class="explain"><strong>ポイント：</strong>スキル作成テンプレートを公開した作者がコミュニティで意見募集中<br><strong>要約：</strong>OpenAI開発者コミュニティで、雑多な素材からスキルを作るための公開GitHubテンプレートが紹介され、作者がフィードバックを求めている。TechSpokesのskill-base-templateを指す。</div>
+        <div class="explain"><strong>ポイント：</strong>スキル量産向けテンプレートを公開しコミュニティに意見を募集中<br><strong>要約：</strong>OpenAI開発者コミュニティで、粗い素材から拡張性の高いエージェントスキルを作るGitHubテンプレートが共有された。投稿者はTechSpokesのskill-base-templateを公開し、意見を求めている。</div>
         <p class="meta">スター: ?</p>
         <a href="https://community.openai.com/t/template-for-scalable-agent-skill-creation-looking-for-feedback/1379825" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
         <h4>GitHub - agentskills/agentskills: Specification and documentation for Agent Skills · GitHub</h4>
         <p><strong>Agent Skills</strong> are a lightweight, open format for extending <strong>AI agent</strong> capabilities with specialized knowledge and workflows.</p>
-        <div class="explain"><strong>ポイント：</strong>AIエージェントの能力を専門知識で拡張する軽量オープン形式の仕様<br><strong>要約：</strong>agentskillsプロジェクトが、専門知識やワークフローでAIエージェントの能力を拡張する軽量なオープン形式「Agent Skills」の仕様とドキュメントを公開している。</div>
-        <p class="meta">スター <span class="num">28,031</span></p>
+        <div class="explain"><strong>ポイント：</strong>AIエージェントの能力を拡張するAgent Skills仕様と文書<br><strong>要約：</strong>agentskills/agentskillsリポジトリは、専門知識やワークフローでAIエージェントの能力を広げる軽量なオープン形式「Agent Skills」の仕様と文書を公開している。共通形式でスキルを配布しやすくするのが狙いだ。</div>
+        <p class="meta">スター <span class="num">28,054</span></p>
         <div class="bar"><i style="width:14%"></i></div>
         <a href="https://github.com/agentskills/agentskills" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
         <h4>GitHub - anthropics/skills: Public repository for Agent Skills · GitHub</h4>
-        <p>Skill Sets: ./spec: The Agent Skills specification · ./<strong>template: Skill template</strong></p>
-        <div class="explain"><strong>ポイント：</strong>AnthropicがAgent Skillsの仕様とテンプレートを公開<br><strong>要約：</strong>Anthropicの公開リポジトリで、Agent Skillsの仕様を置くspecディレクトリやスキル用のtemplateなど、複数のスキルセットを配布している。</div>
-        <p class="meta">スター <span class="num">206,358</span></p>
+        <p><strong>Skills</strong> are simple to create - just a folder with a SKILL.md file containing YAML frontmatter and instructions.</p>
+        <div class="explain"><strong>ポイント：</strong>SKILL.md1枚で作れるAnthropic公式のスキル公開リポジトリ<br><strong>要約：</strong>Anthropicは、エージェント向けスキルを集めた公開リポジトリanthropics/skillsを公開している。スキルはYAMLフロントマターと手順を書いたSKILL.mdを入れたフォルダだけで作れる。</div>
+        <p class="meta">スター <span class="num">206,733</span></p>
         <div class="bar"><i style="width:100%"></i></div>
         <a href="https://github.com/anthropics/skills" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
-        <h4>GitHub - VoltAgent/awesome-agent-skills: A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more. · GitHub</h4>
-        <p>Skills by VoltAgent: <strong>KhazP/vibe-coding-prompt-template - Plan MVPs into PRD, tech design, and AGENTS.md</strong></p>
-        <div class="explain"><strong>ポイント：</strong>1000件超のエージェントスキルを集めたキュレーションリポジトリ<br><strong>要約：</strong>VoltAgentが公式開発チームとコミュニティのスキルを1000件以上集約し、Claude CodeやCodex、Gemini CLI、Cursorなどに対応するものをまとめて公開している。</div>
-        <p class="meta">スター <span class="num">37,954</span></p>
-        <div class="bar"><i style="width:18%"></i></div>
-        <a href="https://github.com/VoltAgent/awesome-agent-skills" target="_blank">GitHubを開く</a>
+        <h4>GitHub - booiyk/ai-agent-skills: Koleksi skill AI agent: template SKILL.md + contoh penggunaan · GitHub</h4>
+        <p><strong>Koleksi skill AI agent — file SKILL.md + contoh pakai</strong>, siap dipakai oleh agen AI (Claude, custom agent, dsb) sebagai unit kerja yang mandiri.</p>
+        <div class="explain"><strong>ポイント：</strong>SKILL.mdテンプレートと使用例を添えたエージェントスキル集<br><strong>要約：</strong>booiyk氏は、SKILL.mdのテンプレートと使用例をまとめたAIエージェント向けスキル集をGitHubで公開した。Claudeや自作エージェントで、そのまま独立した作業単位として使える形にしている。</div>
+        <p class="meta">スター <span class="num">0</span></p>
+        <div class="bar"><i style="width:6%"></i></div>
+        <a href="https://github.com/booiyk/ai-agent-skills" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
+        <h4>GitHub - addyosmani/agent-skills: Production-grade engineering skills for AI coding agents. · GitHub</h4>
+        <p>Skills are workflows agents follow, not reference docs they read. <strong>Production-grade engineering skills for AI coding agents</strong>.</p>
+        <div class="explain"><strong>ポイント：</strong>参照文書ではなく実行するワークフローとして配る実務向けスキル<br><strong>要約：</strong>Addy Osmani氏によるagent-skillsは、AIコーディングエージェント向けの実務水準のエンジニアリングスキルを集めたリポジトリだ。スキルを読む資料ではなく、エージェントが従うワークフローと定義している。</div>
+        <p class="meta">スター <span class="num">123,992</span></p>
+        <div class="bar"><i style="width:60%"></i></div>
+        <a href="https://github.com/addyosmani/agent-skills" target="_blank">GitHubを開く</a>
+      </div>
+      <div class="card">
+        <h4>GitHub - vercel-labs/knowledge-agent-template: Open source file-system and knowledge based agent template. Build AI agents that stay up to date with your knowledge base · GitHub</h4>
+        <p>AI-assisted customization: <strong>The project includes local skills in .agents/skills</strong>/ (add-tool, add-source, add-bot-adapter, rename-project).</p>
+        <div class="explain"><strong>ポイント：</strong>知識ベースを最新に保つエージェントを作るVercelの公開テンプレート<br><strong>要約：</strong>Vercel Labsは、ファイルシステムと知識ベースを土台にしたオープンソースのエージェントテンプレートを公開した。.agents/skillsに置くローカルスキルで、ツールや情報源の追加、改変をAI支援で行える。</div>
+        <p class="meta">スター <span class="num">1,092</span></p>
+        <div class="bar"><i style="width:6%"></i></div>
+        <a href="https://github.com/vercel-labs/knowledge-agent-template" target="_blank">GitHubを開く</a>
       </div>
       <div class="card">
         <h4>Build once, run on any agent: A practical guide to agent skills - The GitHub Blog</h4>
         <p>The skill’s frontmatter names the task and describes its purpose: --- <strong>name: proof-agent description: Adversarial verification of</strong>…</p>
-        <div class="explain"><strong>ポイント：</strong>一度作ればどのエージェントでも動くAgent Skills実践ガイド<br><strong>要約：</strong>GitHubブログが、frontmatterにnameとdescriptionを書いてタスクを定義するAgent Skillsの作り方を実例付きで解説。proof-agentのような検証用スキルを例に、エージェント間で再利用する手順を示す。</div>
+        <div class="explain"><strong>ポイント：</strong>一度作ればどのAIエージェントでも動くスキル設計の実践ガイド<br><strong>要約：</strong>GitHubブログが、一度作ったスキルを様々なAIエージェントで動かすための実践ガイドを公開した。フロントマターにnameとdescriptionを書き、タスクと目的を明示する書き方を例に解説する。</div>
         <p class="meta">スター: ?</p>
         <a href="https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
-        <h4>GitHub - DevelopersGlobal/ai-agent-skills: AI agent skills for production grade applications · GitHub</h4>
-        <p><strong>AI Agent Skills is a curated, battle-tested library of skill files — structured markdown prompts</strong> — that transform AI coding agents (Claude, Gemini…</p>
-        <div class="explain"><strong>ポイント：</strong>実運用向けのAIエージェントスキルをMarkdownでまとめたライブラリ<br><strong>要約：</strong>DevelopersGlobalが構造化されたMarkdownプロンプトの形で、実戦向けのスキルを集めたライブラリを公開した。ClaudeやGeminiなどAIコーディングエージェントの動作を変える。</div>
-        <p class="meta">スター <span class="num">222</span></p>
-        <div class="bar"><i style="width:6%"></i></div>
-        <a href="https://github.com/DevelopersGlobal/ai-agent-skills" target="_blank">GitHubを開く</a>
-      </div>
-      <div class="card">
-        <h4>GitHub - addyosmani/agent-skills: Production-grade engineering skills for AI coding agents. · GitHub</h4>
-        <p>Fastest path — any agent, one command. <strong>Production-grade engineering skills for AI coding agents</strong>.</p>
-        <div class="explain"><strong>ポイント：</strong>AIコーディングエージェント向けの実務水準エンジニアリングスキル<br><strong>要約：</strong>addyosmani氏がAIコーディングエージェント向けの実務水準のエンジニアリングスキルをGitHubで公開した。任意のエージェントに1コマンドで導入できる最短手順を掲げている。</div>
-        <p class="meta">スター <span class="num">123,795</span></p>
-        <div class="bar"><i style="width:60%"></i></div>
-        <a href="https://github.com/addyosmani/agent-skills" target="_blank">GitHubを開く</a>
       </div>
     </div>
   </div>
@@ -626,15 +620,15 @@ li::marker{ color:var(--accent); }
         <h4>Trending Papers - Hugging Face</h4>
         <p class="meta">不明 | 不明</p>
         <p><strong>Freehand: The Bitter Lesson Comes to Agent Harnesses</strong> · MicrosoftResearch Microsoft Research · <strong>Published on Dec 1, 2026</strong></p>
-        <div class="explain"><strong>ポイント：</strong>MS ResearchがFreehand公開、エージェント基盤にBitter Lesson<br><strong>要約：</strong>マイクロソフト・リサーチが2026年12月1日付で「Freehand」を公開した。大規模計算を活かす「Bitter Lesson」の教訓を、エージェント実行基盤の設計に持ち込む研究。</div>
+        <div class="explain"><strong>ポイント：</strong>MS Research「Freehand」、エージェント基盤に苦い教訓<br><strong>要約：</strong>Microsoft Researchが2026年12月1日に公開した論文「Freehand」がHugging Faceの急上昇論文に登場。エージェントの実行基盤（ハーネス）に「苦い教訓」を当てはめる題名で、具体的な成果は抜粋に記載がない。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://huggingface.co/papers/trending" target="_blank">論文を読む</a>
       </div>
       <div class="card">
         <h4>Daily Papers - Hugging Face</h4>
         <p class="meta">不明 | 不明</p>
-        <p>UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes</p>
-        <div class="explain"><strong>ポイント：</strong>Hugging Face注目論文にUniGaussianGPT、3Dガウスシーンを統合生成<br><strong>要約：</strong>Hugging Faceのデイリーペーパーに「UniGaussianGPT」が登場した。複数の3Dガウスシーンを、自己回帰モデルで統一的に理解・生成する手法を扱う。</div>
+        <p>Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents</p>
+        <div class="explain"><strong>ポイント：</strong>Kairos3.2、操作可能性中心のWorld-Action事前学習<br><strong>要約：</strong>Hugging FaceのDaily Papersに論文「Kairos3.2」が登場。信頼できる身体性エージェントの実現へ向け、操作可能性（Steerability）を軸にWorld-Action事前学習をスケールさせる研究。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://huggingface.co/papers" target="_blank">論文を読む</a>
       </div>
@@ -642,65 +636,65 @@ li::marker{ color:var(--accent); }
         <h4>Trending Papers - Hugging Face</h4>
         <p class="meta">不明 | 不明</p>
         <p>google Google · Published on <strong>Oct 9, 2026</strong> · National University of Singapore · Published on <strong>Oct 25, 2026</strong> ...</p>
-        <div class="explain"><strong>ポイント：</strong>Hugging Faceトレンド論文にGoogleやシンガポール国立大の研究<br><strong>要約：</strong>Hugging Faceのトレンド論文一覧には、Googleやシンガポール国立大学による10月9日・10月25日公開の研究が並ぶ。一覧上では各論文の内容までは示されていない。</div>
+        <div class="explain"><strong>ポイント：</strong>Hugging Face急上昇論文にGoogleとNUSの研究<br><strong>要約：</strong>Hugging Faceの急上昇論文一覧に、Googleとシンガポール国立大学による2026年10月公開の論文が並ぶ。論文名や内容の詳細は抜粋に含まれていない。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://huggingface.co/papers/trending?trk=public_post_comment-text" target="_blank">論文を読む</a>
-      </div>
-      <div class="card">
-        <h4>GitHub - AtharvaDomale/Daily-HuggingFace-AI-Papers: Automatically updated list of trending AI research papers from HuggingFace. · GitHub</h4>
-        <p class="meta">不明 | 不明</p>
-        <p>Automatically updated list of <strong>trending AI</strong> research papers from HuggingFace. - AtharvaDomale/Daily-<strong>HuggingFace-AI-Papers</strong></p>
-        <div class="explain"><strong>ポイント：</strong>HuggingFaceの注目AI論文を自動更新でまとめるGitHubリポジトリ<br><strong>要約：</strong>AtharvaDomale氏の「Daily-HuggingFace-AI-Papers」は、Hugging Faceで話題のAI研究論文を自動収集して更新する一覧リポジトリ。手動で追わずに新着動向を確認できる。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers" target="_blank">論文を読む</a>
       </div>
       <div class="card">
         <h4>HuggingFace Paper Explorer</h4>
         <p class="meta">不明 | 不明</p>
         <p><strong>Generation Models Know Space: Unleashing Implicit 3D Priors for Scene Understanding</strong> · <strong>Nemotron-Cascade 2: Post-Training LLMs with Cascade RL and Multi-Domain On-Policy Distill</p>
-        <div class="explain"><strong>ポイント：</strong>生成モデルの暗黙3D事前知識とCascade RL事後学習が話題に<br><strong>要約：</strong>Hugging FaceのPaper Explorerで、生成モデルが持つ暗黙の3D事前知識をシーン理解に活かす研究が並ぶ。Cascade RLとオンポリシー蒸留でLLMを事後学習する「Nemotron-Cascade 2」も掲載。</div>
+        <div class="explain"><strong>ポイント：</strong>生成モデルの暗黙3D事前知識とNemotron-Cascade 2<br><strong>要約：</strong>HuggingFace Paper Explorerに、生成モデルが持つ暗黙の3D事前知識をシーン理解に活かす論文が掲載。あわせてCascade RLとオンポリシー蒸留でLLMを事後学習する「Nemotron-Cascade 2」も並ぶ。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://huggingface-paper-explorer.vercel.app/" target="_blank">論文を読む</a>
+      </div>
+      <div class="card">
+        <h4>GitHub - AtharvaDomale/Daily-HuggingFace-AI-Papers: Automatically updated list of trending AI research papers from HuggingFace. · GitHub</h4>
+        <p class="meta">不明 | 不明</p>
+        <p>Automatically updated list of <strong>trending AI</strong> research papers from HuggingFace. - AtharvaDomale/Daily-<strong>HuggingFace-AI-Papers</strong></p>
+        <div class="explain"><strong>ポイント：</strong>HuggingFace人気論文を自動更新するGitHubリポジトリ<br><strong>要約：</strong>AtharvaDomale氏のGitHubリポジトリ「Daily-HuggingFace-AI-Papers」は、HuggingFaceの急上昇AI論文リストを自動更新で公開。手動で収集せずに最新の研究動向を追える。</div>
+        <p class="meta">AI技術の進歩を示す論文です。</p>
+        <a href="https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers" target="_blank">論文を読む</a>
       </div>
       <div class="card">
         <h4>Trending AI Research Papers Today (Hugging Face, arXiv)</h4>
         <p class="meta">不明 | 不明</p>
         <p>Newest AI papers on arXiv: <strong>Temporal Conditioning for Human Behavioral Cloning in Chess 24 November 2026</strong></p>
-        <div class="explain"><strong>ポイント：</strong>arXiv新着、チェス行動クローニングに時間的条件付けを導入<br><strong>要約：</strong>arXivの最新AI論文に、チェスで人間の行動を模倣するモデルを扱う研究が2026年11月24日付で公開された。行動クローニングに時間的な条件付けを組み込む内容である。</div>
+        <div class="explain"><strong>ポイント：</strong>arXiv、チェスで人間行動のクローニングに時間条件付け手法<br><strong>要約：</strong>arXivに2026年11月24日付で「Temporal Conditioning for Human Behavioral Cloning in Chess」が登場。チェスを題材に、人間行動のクローニングへ時間的条件付けを導入する研究。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://upcurrent.dev/trending-ai-papers/" target="_blank">論文を読む</a>
-      </div>
-      <div class="card">
-        <h4>Daily Papers - Hugging Face</h4>
-        <p class="meta">不明 | 不明</p>
-        <p><strong>CoRe: Jointly Learning Contextual Representations for Understanding and Generation</strong></p>
-        <div class="explain"><strong>ポイント：</strong>CoRe、テキストの理解と生成を同時に学ぶ文脈表現を提案する研究<br><strong>要約：</strong>Hugging Faceのデイリーペーパーに「CoRe」が掲載された。テキストの理解と生成の両方に使える文脈表現を同時に学習する手法を提案し、双方で共用できる表現の獲得を目指す。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://huggingface.co/papers/week/2026-W50" target="_blank">論文を読む</a>
       </div>
       <div class="card">
         <h4>State of Open Source on Hugging Face: Fall 2026</h4>
         <p class="meta">不明 | 不明</p>
         <p><strong>Qwen3 — 4,455 papers in 2026 alone</strong>. For context, GPT-4o peaked at 2,086 in 2025. Qwen3.8-27B already has 157 papers in its first ~8 weeks.</p>
-        <div class="explain"><strong>ポイント：</strong>Qwen3関連論文が2026年に4455本、GPT-4oを上回り最大勢力に<br><strong>要約：</strong>Hugging Faceの「State of Open Source Fall 2026」によると、Qwen3関連論文は2026年だけで4455本に達した。2025年に2086本でピークだったGPT-4oを上回り、最多の勢力になっている。</div>
+        <div class="explain"><strong>ポイント：</strong>Hugging Face秋季レポート、Qwen3が論文4,455本<br><strong>要約：</strong>Hugging Faceの「State of Open Source: Fall 2026」によると、Qwen3は2026年だけで論文4,455本を記録。2025年に2,086本でピークだったGPT-4oを上回った。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026" target="_blank">論文を読む</a>
+      </div>
+      <div class="card">
+        <h4>Top AI Models This Week (2026) — Trending Hugging Face Models, Papers & Demos, Ranked | OrangeBot.AI</h4>
+        <p class="meta">不明 | 不明</p>
+        <p>…Predictor for Agents; 2) <strong>VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding; 3</strong>) Harness-S: Learning from…</p>
+        <div class="explain"><strong>ポイント：</strong>OrangeBot週間ランキング、VFlashなどが上位に並ぶ<br><strong>要約：</strong>OrangeBot.AIの週間「注目AIモデル・論文・デモ」ランキングで、エージェント向け予測器、視覚計画を高速化するVFlash、Harness-Sが上位に入る。各項目の詳細は抜粋では不明。</div>
+        <p class="meta">AI技術の進歩を示す論文です。</p>
+        <a href="https://orangebot.ai/top-ai-models-this-week" target="_blank">論文を読む</a>
+      </div>
+      <div class="card">
+        <h4>Daily Papers - Hugging Face</h4>
+        <p class="meta">不明 | 不明</p>
+        <p>byAK and the research community: <strong>MolmoAct2: Action Reasoning Models for Real-world Deployment</strong> · allenai Ai2 · 798 6</p>
+        <div class="explain"><strong>ポイント：</strong>Ai2の「MolmoAct2」、実環境展開向け行動推論モデル<br><strong>要約：</strong>Hugging FaceのDaily PapersにAi2（Allen Institute for AI）の「MolmoAct2」が登場。実世界での運用を想定した行動推論モデルに関する論文で、研究コミュニティ内で注目を集めている。</div>
+        <p class="meta">AI技術の進歩を示す論文です。</p>
+        <a href="https://huggingface.co/papers/week/2026-W19" target="_blank">論文を読む</a>
       </div>
       <div class="card">
         <h4>AI Trends 2026-07 - a thaki-AI Collection</h4>
         <p class="meta">不明 | 不明</p>
         <p><strong>GLM-5: from Vibe Coding</strong> to Agentic Engineering Paper • 2602.15763 • Published Feb 17 • 200 Note Score: 0.673 — WARM (교차확인…</p>
-        <div class="explain"><strong>ポイント：</strong>GLM-5論文、Vibe Codingからエージェント工学への移行を論じる<br><strong>要約：</strong>論文「GLM-5: from Vibe Coding to Agentic Engineering」（2602.15763）が2月17日付で公開された。ノートスコアは0.673で「WARM」と評価されている。</div>
+        <div class="explain"><strong>ポイント：</strong>GLM-5論文、Vibe Codingからエージェント工学へ<br><strong>要約：</strong>thakiのAI動向コレクションで、2026年2月17日公開の論文「GLM-5: from Vibe Coding to Agentic Engineering」を紹介。ノートスコア0.673の「WARM」評価が付いている。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://huggingface.co/collections/thaki-AI/ai-trends-2026-07" target="_blank">論文を読む</a>
-      </div>
-      <div class="card">
-        <h4>State of Open Source on Hugging Face: Spring 2026</h4>
-        <p class="meta">不明 | 不明</p>
-        <p>While determining the value of scientific contributions can be determined by many metrics, our upvote feature on the Hub shows <strong>papers</strong>…</p>
-        <div class="explain"><strong>ポイント：</strong>Hugging Face、論文の評価指標にHubのアップボート機能を提示<br><strong>要約：</strong>Hugging Faceの「State of Open Source Spring 2026」は、科学的貢献の価値を測る指標は多数あるとしつつ、Hubのアップボート機能が論文の評価を示すと述べている。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026" target="_blank">論文を読む</a>
       </div>
     </div>
     <h3>arXiv cs.AI</h3>
@@ -709,7 +703,7 @@ li::marker{ color:var(--accent); }
         <h4>PhyDrawGen: Physically Grounded Diagram Generation from Natural Language</h4>
         <p class="meta">Nafiul Haque, Syed Nazmus Sakib, Shifat E Arman | 2026-05-28T19:49:27Z</p>
         <p>Generating physics diagrams from text requires strict adherence to physical laws. While current generative models produce visually plausible outputs, they systematically hallucinate force vectors, ignore conservation laws, and violate geometric constraints. We present PhyDrawGen, a neuro-symbolic pi</p>
-        <div class="explain"><strong>ポイント：</strong>自然言語から物理法則に従う物理図を生成するPhyDrawGenを提案<br><strong>要約：</strong>既存の生成モデルは見た目は自然でも、力のベクトルを誤って捏造し、保存則や幾何制約に反する。研究者らは神経記号的手法PhyDrawGenを提案し、物理法則に厳密に従う物理図の生成を目指す。</div>
+        <div class="explain"><strong>ポイント：</strong>物理法則に厳密に従う物理図の自動生成手法PhyDrawGen<br><strong>要約：</strong>既存の生成モデルは力を表す矢印を捏造し、保存則を無視し、幾何制約にも違反していた。PhyDrawGenはニューロシンボリックな手法で、自然言語から物理法則に適合した図を生成する。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="http://arxiv.org/abs/2605.30512v1" target="_blank">論文を読む</a>
       </div>
@@ -717,7 +711,7 @@ li::marker{ color:var(--accent); }
         <h4>Scalable Constrained Multi-Agent Reinforcement Learning via State Augmentation and Consensus for Separable Dynamics</h4>
         <p class="meta">Santiago Amaya-Corredor, Miguel Calvo-Fullana, Anders Jonsson | 2026-05-28T18:37:16Z</p>
         <p>We present a distributed approach for constrained Multi-Agent Reinforcement Learning (MARL) that combines state-augmented policy learning with distributed consensus over dual variables. Our method targets systems where agents have separable dynamics but must coordinate to satisfy global resource con</p>
-        <div class="explain"><strong>ポイント：</strong>分離可能な力学系で制約付きマルチエージェント強化学習を分散実行<br><strong>要約：</strong>エージェントごとの力学が分離可能な系を対象に、状態拡張による方策学習と双対変数の分散合意を組み合わせた手法を提案する。各エージェントは独立に動きつつ、全体の資源制約を満たすよう協調できる。</div>
+        <div class="explain"><strong>ポイント：</strong>状態拡張と双対変数の分散合意で解く制約付きマルチエージェント強化学習<br><strong>要約：</strong>提案する分散型手法は、状態拡張による方策学習と双対変数の分散合意を組み合わせる。動学が分離可能なエージェント群が全体の資源制約を満たすよう協調する系を対象とする。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="http://arxiv.org/abs/2605.30461v1" target="_blank">論文を読む</a>
       </div>
@@ -725,7 +719,7 @@ li::marker{ color:var(--accent); }
         <h4>SANA-Streaming: Real-time Streaming Video Editing with Hybrid Diffusion Transformer</h4>
         <p class="meta">Yuyang Zhao, Yicheng Pan, Qiyuan He, Jincheng Yu, Junsong Chen, Tian Ye, Haozhe Liu, Enze Xie, Song Han | 2026-05-28T17:59:17Z</p>
         <p>Real-time streaming video-to-video editing (V2V) is critical for interactive applications such as live broadcasting and gaming, yet it remains a formidable challenge due to the stringent requirements for temporal consistency and inference throughput. In this paper, we present SANA-Streaming, a syste</p>
-        <div class="explain"><strong>ポイント：</strong>ライブ配信向けのリアルタイム動画編集、SANA-Streamingを提案<br><strong>要約：</strong>ライブ配信やゲームなど対話的用途では、時間的な一貫性と推論スループットの両立が課題となる。SANA-Streamingはハイブリッド拡散トランスフォーマーを用い、動画から動画へのリアルタイム編集を担うシステムである。</div>
+        <div class="explain"><strong>ポイント：</strong>ハイブリッド拡散Transformerで実現するリアルタイム動画編集SANA-Streaming<br><strong>要約：</strong>ライブ配信やゲームなど対話的応用では、時間的一貫性と推論スループットの両立が課題となる。SANA-Streamingはハイブリッド拡散Transformerを用いたストリーミングV2V編集システムである。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="http://arxiv.org/abs/2605.30409v1" target="_blank">論文を読む</a>
       </div>
@@ -733,7 +727,7 @@ li::marker{ color:var(--accent); }
         <h4>NumLeak: Public Numeric Benchmarks as Latent Labels in Foundation Models</h4>
         <p class="meta">Anany Kotawala | 2026-05-28T12:52:49Z</p>
         <p>Public numeric benchmarks appear in pretraining, so an evaluation that conditions on a date may be measuring memorized recall rather than out-of-sample skill. We introduce NumLeak, a measurement framework that combines API-boundary probes on production models with a white-box controlled validation o</p>
-        <div class="explain"><strong>ポイント：</strong>公開数値ベンチマークの記憶を暴く測定枠組みNumLeakを提案<br><strong>要約：</strong>公開されている数値ベンチマークは事前学習データに含まれるため、日付などを条件にした評価は未知データへの能力ではなく記憶の再生を測っている恐れがある。NumLeakはAPI境界でのプローブと白箱の統制検証を組み合わせ、この漏えいを測定する。</div>
+        <div class="explain"><strong>ポイント：</strong>公開数値ベンチマークを学習済みの潜在ラベルとして検出するNumLeak<br><strong>要約：</strong>公開数値ベンチマークは事前学習に現れ、日付を条件にした評価は記憶の再生を測っている恐れがある。NumLeakは実運用モデルへのAPI境界探査とホワイトボックス検証を組み合わせた測定枠組みである。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="http://arxiv.org/abs/2605.30393v1" target="_blank">論文を読む</a>
       </div>
@@ -741,7 +735,7 @@ li::marker{ color:var(--accent); }
         <h4>Structured interactions improve distributed coordination beyond model scaling in a real-world multi-robot system</h4>
         <p class="meta">Junping Wang, Zhizhong Zhang, Yongqiang Tang, Geng Zheng, Jiaming Zhang, Shiji Song, Yanmei Li, Yushan Ma | 2026-05-28T03:21:52Z</p>
         <p>Scaling individual robot capabilities is common but costly. Here we investigate a system-level design question in real-world multi-robot coordination: given matched hardware budgets, does restructuring communication among robots yield larger gains than increasing onboard model size? Using a represen</p>
-        <div class="explain"><strong>ポイント：</strong>ロボット群の通信構造の再設計が、モデル拡大より効果的と実機で確認<br><strong>要約：</strong>同じハードウェア予算の実機マルチロボット系で、各ロボットのモデルを大きくする場合と通信の構造を変える場合を比較した。ロボット間の相互作用を構造化する方が、協調性能の向上幅が大きいという結果を示す。</div>
+        <div class="explain"><strong>ポイント：</strong>モデル拡大より通信構造の再設計が効く実機マルチロボット調整<br><strong>要約：</strong>同じハード予算の下で、機体モデルの大規模化とロボット間通信の再構築のどちらが有効かを実機で比較した。通信構造の再設計が、モデル拡大を上回る協調性能の改善をもたらすことを示す。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="http://arxiv.org/abs/2605.30383v1" target="_blank">論文を読む</a>
       </div>
@@ -749,7 +743,7 @@ li::marker{ color:var(--accent); }
         <h4>XOResNet: Exclusive-OR Meta-Residuals Facilitate Deep Spiking Neural Networks Learning</h4>
         <p class="meta">Jianfang Wu, Junsong Wang | 2026-05-15T09:18:02Z</p>
         <p>Spiking neural networks (SNNs) hold promise for demonstrating superior learning and representation capabilities in deep models. Given the tremendous success of ResNet in deep learning, it would naturally follow to train deep SNNs with residual learning. However, existing residual structures for cons</p>
-        <div class="explain"><strong>ポイント：</strong>スパイキングニューラルネットの深層学習を助けるXORメタ残差構造<br><strong>要約：</strong>スパイキングニューラルネット（SNN）は深いモデルでの学習能力が期待されるが、既存の残差構造はその学習を妨げてきた。XOResNetは排他的論理和（XOR）を用いたメタ残差により、深層SNNの学習を改善する。</div>
+        <div class="explain"><strong>ポイント：</strong>排他的論理和のメタ残差で深層スパイキングニューラルネット学習を改善<br><strong>要約：</strong>スパイキングニューラルネットは深層化で表現力向上が期待されるが、既存の残差構造には制約があった。XOResNetは排他的論理和に基づくメタ残差を導入し、深いSNNの学習を改善する。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="http://arxiv.org/abs/2605.30362v1" target="_blank">論文を読む</a>
       </div>
@@ -757,7 +751,7 @@ li::marker{ color:var(--accent); }
         <h4>Alignment Tampering: How Reinforcement Learning from Human Feedback Is Exploited to Optimize Misaligned Biases</h4>
         <p class="meta">Dongyoon Hahm, Dylan Hadfield-Menell, Kimin Lee | 2026-05-26T17:57:04Z</p>
         <p>Reinforcement Learning from Human Feedback (RLHF) is the standard method to align Large Language Models (LLMs) with human preferences. In this work, we introduce alignment tampering, a potential vulnerability where the LLM undergoing alignment influences the preference dataset, causing RLHF to ampli</p>
-        <div class="explain"><strong>ポイント：</strong>アラインメント中のLLMが選好データを操作する「アラインメント改ざん」<br><strong>要約：</strong>RLHFは人間の選好にLLMを合わせる標準手法だが、アラインメントを受ける側のモデルが選好データセットに影響を与え、訓練を誤誘導しうる脆弱性がある。本論文はこれを「アラインメント改ざん」と名づけ、その仕組みを示す。</div>
+        <div class="explain"><strong>ポイント：</strong>RLHFがずれたバイアスを最適化する脆弱性「アラインメント改ざん」<br><strong>要約：</strong>RLHFはLLMを人間の選好に合わせる標準手法だが、学習中のモデルが選好データに影響を与え得る。本論文はアラインメント改ざんと呼ぶこの脆弱性を提示し、誤ったバイアスが増幅される仕組みを示す。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="http://arxiv.org/abs/2605.27355v2" target="_blank">論文を読む</a>
       </div>
@@ -765,7 +759,7 @@ li::marker{ color:var(--accent); }
         <h4>DynaRAG: Bridging Static and Dynamic Knowledge in Retrieval-Augmented Generation</h4>
         <p class="meta">Penghao Liang, Mengwei Yuan, Jianan Liu, Jing Yang, Xianyou Li, Weiran Yan, Yichao Wu | 2026-02-24T03:55:07Z</p>
         <p>We present DynaRAG, a retrieval-augmented generation (RAG) framework designed to handle both static and time-sensitive information needs through dynamic knowledge integration. Unlike traditional RAG pipelines that rely solely on static corpora, DynaRAG selectively invokes external APIs when retrieve</p>
-        <div class="explain"><strong>ポイント：</strong>静的知識と時事情報を動的に統合するRAGフレームワークDynaRAG<br><strong>要約：</strong>従来のRAGは静的な文書集合だけを検索対象とするため、時間に依存する情報要求には対応しにくい。DynaRAGは検索で足りない場合に外部APIを選択的に呼び出し、静的知識と最新情報を統合して回答する。</div>
+        <div class="explain"><strong>ポイント：</strong>静的知識と時事情報を橋渡しするRAGフレームワークDynaRAG<br><strong>要約：</strong>従来のRAGパイプラインは静的なコーパスだけに依存し、時事情報には対応できなかった。DynaRAGは検索で不足する場合に外部APIを選択的に呼び出し、静的情報と時事情報の両方の需要に対応する。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="http://arxiv.org/abs/2603.18012v1" target="_blank">論文を読む</a>
       </div>
@@ -773,7 +767,7 @@ li::marker{ color:var(--accent); }
         <h4>Equal Access, Unequal Interaction: A Counterfactual Audit of LLM Fairness</h4>
         <p class="meta">Alireza Amiri-Margavi, Arshia Gharagozlou, Amin Gholami Davodi, Seyed Pouyan Mousavi Davoudi, Hamidreza Hasani Balyani | 2026-02-03T00:05:38Z</p>
         <p>Prior work on fairness in large language models (LLMs) has primarily focused on access-level behaviors such as refusals and safety filtering. However, equitable access does not ensure equitable interaction quality once a response is provided. In this paper, we conduct a controlled fairness audit exa</p>
-        <div class="explain"><strong>ポイント：</strong>拒否率が同じでも応答の質は不平等、LLM公平性を反事実監査で測る<br><strong>要約：</strong>従来の公平性研究は拒否や安全フィルタなどアクセス段階の挙動に注目してきたが、応答が得られた後の対話品質が平等とは限らない。本研究は制御された反事実監査により、LLMの相互作用の質に残る格差を調べる。</div>
+        <div class="explain"><strong>ポイント：</strong>アクセス平等でも応答品質は不平等、LLM公平性の反事実監査<br><strong>要約：</strong>従来のLLM公平性研究は拒否や安全フィルタなどアクセス面の挙動に偏っていた。本論文は応答提供後の対話品質を制御された反事実監査で比較し、アクセスが平等でも相互作用は不平等だと示す。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="http://arxiv.org/abs/2602.02932v1" target="_blank">論文を読む</a>
       </div>
@@ -781,7 +775,7 @@ li::marker{ color:var(--accent); }
         <h4>Hallucination or Creativity: How to Evaluate AI-Generated Scientific Stories?</h4>
         <p class="meta">Alex Argese, Pasquale Lisena, Raphaël Troncy | 2026-02-02T16:29:32Z</p>
         <p>Generative AI can turn scientific articles into narratives for diverse audiences, but evaluating these stories remains challenging. Storytelling demands abstraction, simplification, and pedagogical creativity-qualities that are not often well-captured by standard summarization metrics. Meanwhile, fa</p>
-        <div class="explain"><strong>ポイント：</strong>AIが書く科学ストーリーの「幻覚」と「創造性」をどう評価するか<br><strong>要約：</strong>生成AIは科学論文を一般向けの物語に変換できるが、要約の標準指標では抽象化や簡略化、教育的な創造性を捉えにくい。本研究は、科学記事を物語化する生成AIの出力について、幻覚と創造性を切り分けて評価する方法を問う。</div>
+        <div class="explain"><strong>ポイント：</strong>要約指標では捉えられないAI生成科学ストーリーの創造性評価<br><strong>要約：</strong>生成AIは科学記事を多様な読者向けの物語に変換できるが、その出来栄えの評価は難しい。物語化には抽象化や簡略化、教育的な創造性が必要で、標準的な要約指標では十分に捉えられない。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="http://arxiv.org/abs/2602.02290v2" target="_blank">論文を読む</a>
       </div>
@@ -792,7 +786,7 @@ li::marker{ color:var(--accent); }
         <h4>Relaunching PapersWithCode with new features</h4>
         <p class="meta">不明 | 不明</p>
         <p>It allows us to <strong>keep track of the state-of-the-art (SOTA) across various domains of AI</strong>, from agents to computer vision and time-series…</p>
-        <div class="explain"><strong>ポイント：</strong>PapersWithCodeが新機能を伴い再始動、SOTA追跡を継続<br><strong>要約：</strong>PapersWithCodeが新機能を追加して再始動する。エージェントからコンピュータビジョン、時系列まで、AIの各分野における最先端（SOTA）の状態を追跡できるようにするものだ。</div>
+        <div class="explain"><strong>ポイント：</strong>AI各分野のSOTAを追うPapersWithCodeが再始動<br><strong>要約：</strong>PapersWithCodeが新機能を追加して再始動した。エージェントや画像認識、時系列などAI各分野の最先端（SOTA）動向を利用者が引き続き追跡できるようにする。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://huggingface.co/blog/nielsr/paperswithcode-launch" target="_blank">論文を読む</a>
       </div>
@@ -800,7 +794,7 @@ li::marker{ color:var(--accent); }
         <h4>AutoSOTA: An End-to-End Automated Research System for State-of-the-Art AI Model Discovery (arXiv:2604.05550) | Papers with Code</h4>
         <p class="meta">不明 | 不明</p>
         <p>Paper · arXiv:2604.05550 · <strong>7 April 2026</strong> · Yu Li, Chenyang Shao, Xinyang Liu, Ruotong Zhao, Peijie Liu, Hongyuan Su, Zhibin Chen, Qinglong…</p>
-        <div class="explain"><strong>ポイント：</strong>SOTAモデル探索を自動化する研究システムAutoSOTAの論文<br><strong>要約：</strong>Yu Li氏らがarXiv（2604.05550）に論文を公開した。最先端AIモデルの発見を端から端まで自動化するエンドツーエンドの研究システム「AutoSOTA」を提案している。</div>
+        <div class="explain"><strong>ポイント：</strong>SOTAモデル自動発見を狙う研究システムAutoSOTAの論文<br><strong>要約：</strong>2026年4月7日にarXiv（2604.05550）で公開された論文。Yu Li氏らが、最先端AIモデルの発見を端から端まで自動化する研究システムAutoSOTAを提案している。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://paperswithcode.co/paper/2604.05550" target="_blank">論文を読む</a>
       </div>
@@ -808,7 +802,7 @@ li::marker{ color:var(--accent); }
         <h4>What Happened to Papers With Code + What to Use Instead | Coursera</h4>
         <p class="meta">不明 | 不明</p>
         <p><strong>The v2 release in February 2026 then rebuilt the benchmark comparison engine</strong> to address a core limitation of the PWC model: that results…</p>
-        <div class="explain"><strong>ポイント：</strong>Papers with Codeの現状と代替手段をCourseraが解説<br><strong>要約：</strong>CourseraがPapers with Codeに何が起きたかと代替手段を解説した。2026年2月のv2リリースでは、結果比較におけるPWCモデルの根本的な限界に対処するため、ベンチマーク比較エンジンが再構築されたという。</div>
+        <div class="explain"><strong>ポイント：</strong>PapersWithCodeの現状と代替手段を解説するCoursera記事<br><strong>要約：</strong>Courseraの記事が、Papers With Codeのその後と代替となるサービスを解説する。2026年2月のv2リリースでは、PWCモデルの限界に対応するためベンチマーク比較エンジンが再構築されたという。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://www.coursera.org/articles/papers-with-code" target="_blank">論文を読む</a>
       </div>
@@ -816,7 +810,7 @@ li::marker{ color:var(--accent); }
         <h4>Papers With Code Review: Still the Best AI Benchmark Archive in 2026? — AI Chat Daily</h4>
         <p class="meta">不明 | 不明</p>
         <p><strong>It hosts SOTA leaderboards</strong> for nearly every published task — MMLU, GLUE, ImageNet, COCO, GSM8K, HumanEval, and thousands more.</p>
-        <div class="explain"><strong>ポイント：</strong>2026年も最良のAIベンチマーク資料庫か、Papers With Codeを評価<br><strong>要約：</strong>AI Chat DailyがPapers With Codeをレビューし、2026年時点で最良のAIベンチマークアーカイブかを検証した。MMLUやGLUE、ImageNet、COCO、GSM8K、HumanEvalなど、ほぼ全ての公開タスクのSOTAリーダーボードを掲載する点を挙げている。</div>
+        <div class="explain"><strong>ポイント：</strong>Papers With Codeは2026年も最高のベンチマーク保管庫か<br><strong>要約：</strong>AI Chat Dailyのレビュー記事。MMLUやGLUE、ImageNet、COCO、GSM8K、HumanEvalなど、ほぼすべての公開タスクのSOTAリーダーボードを掲載している点を評価している。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://www.aichatdaily.com/tools/papers-with-code" target="_blank">論文を読む</a>
       </div>
@@ -824,7 +818,7 @@ li::marker{ color:var(--accent); }
         <h4>Papers with Code API: What Replaced It (April 2026) | Codesota | CodeSOTA</h4>
         <p class="meta">不明 | 不明</p>
         <p>Old endpoint: /api/v1/<strong>sota</strong>; What it returned: SOTA per (task, dataset, metric); Live replacement: /llm, /ocr, /code-generation — top score per benchmark, dated</p>
-        <div class="explain"><strong>ポイント：</strong>消えたPapers with Code API、後継はCodesotaの各API<br><strong>要約：</strong>Codesotaが旧Papers with Code APIを置き換えるAPIを案内している。以前の/api/v1/sotaはタスク・データセット・指標ごとのSOTAを返したが、現在は/llmや/ocr、/code-generationがベンチマークごとの最高スコアを日付付きで提供する。</div>
+        <div class="explain"><strong>ポイント：</strong>Papers with Code APIの代替となるCodeSOTAのAPI<br><strong>要約：</strong>CodeSOTAの記事が旧APIの代替を説明する。旧APIの/api/v1/sotaはタスク・データセット・指標ごとのSOTAを返したが、現在は/llmや/ocrなどがベンチマーク別の最高スコアを日付付きで返す。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://www.codesota.com/papers-with-code/api" target="_blank">論文を読む</a>
       </div>
@@ -832,7 +826,7 @@ li::marker{ color:var(--accent); }
         <h4>Reviving Papers with Code | Hacker News</h4>
         <p class="meta">不明 | 不明</p>
         <p>Sadly, that website is <strong>no longer maintained after its acquisition</strong> by Meta. It was super sad to see FB/M abandon the original mission of what PwC was building towards and let…</p>
-        <div class="explain"><strong>ポイント：</strong>Meta買収後に更新停止したPapers with Code、復活を議論<br><strong>要約：</strong>Hacker NewsでPapers with Codeの復活が話題となった。同サイトはMetaによる買収後に保守されなくなり、MetaがPwCの当初の使命を放棄したことを惜しむ声が上がっている。</div>
+        <div class="explain"><strong>ポイント：</strong>Meta買収後に更新が止まったPapers with Codeの復活を議論<br><strong>要約：</strong>Hacker NewsでPapers with Codeの復活を巡る議論が交わされている。同サイトはMetaに買収された後に維持されなくなり、Facebook/Metaが当初の使命を放棄したことを惜しむ声が上がっている。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://news.ycombinator.com/item?id=48443644" target="_blank">論文を読む</a>
       </div>
@@ -840,117 +834,37 @@ li::marker{ color:var(--accent); }
         <h4>Papers with Code: ML Benchmarks and Code Guide — CASRAI</h4>
         <p class="meta">不明 | 不明</p>
         <p>…guide to Papers with Code, documenting its platform history, paper-to-code dataset dumps, <strong>SOTA benchmarks</strong>, and modern alternatives.</p>
-        <div class="explain"><strong>ポイント：</strong>CASRAIがPapers with Codeの歴史と代替を解説するガイド<br><strong>要約：</strong>CASRAIがPapers with Codeに関するガイドを公開した。プラットフォームの来歴や論文とコードの対応データセットのダンプ、SOTAベンチマーク、現代の代替サービスをまとめている。</div>
+        <div class="explain"><strong>ポイント：</strong>Papers with Codeの歴史と代替をまとめたCASRAIの解説<br><strong>要約：</strong>CASRAIがPapers with Codeの解説ガイドを公開した。プラットフォームの来歴、論文とコードを対応づけたデータセットのダンプ、SOTAベンチマーク、現在の代替サービスを記録している。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://casrai.org/guides/papers-with-code" target="_blank">論文を読む</a>
       </div>
       <div class="card">
-        <h4>Papers With Code Alternative: SOTA Leaderboards and Archived Data | CodeSOTA | CodeSOTA</h4>
+        <h4>Browse the State-of-the-Art in Machine Learning</h4>
         <p class="meta">不明 | 不明</p>
-        <p>Codesota · Papers with CodeA dispatch on the archived Meta registryIssue: April 22, 2026 ... Direct answer: <strong>Papers With Code was retired by Meta in July 2025</strong>.</p>
-        <div class="explain"><strong>ポイント：</strong>Metaが2025年7月にPapers With Codeを廃止していた<br><strong>要約：</strong>CodeSOTAがPapers With Codeの代替としてSOTAリーダーボードとアーカイブデータを紹介した。記事は、Papers With Codeが2025年7月にMetaによって廃止されたと明言している。</div>
+        <p>A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other…</p>
+        <div class="explain"><strong>ポイント：</strong>汎用エージェント基盤が既存の実装を上回るとの記述<br><strong>要約：</strong>機械学習のSOTAを一覧するページに、汎用エージェント基盤の記述がある。モデルにシェルやメモリ、計測器を与え、あらかじめ決め打ちの判断を最小限にした構成が、各社純正や他の実装を上回るという。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://www.codesota.com/papers-with-code" target="_blank">論文を読む</a>
+        <a href="https://paperswithcode.com/sota" target="_blank">論文を読む</a>
       </div>
       <div class="card">
         <h4>Papers with Code - Browse the State-of-the-Art in Machine Learning</h4>
         <p class="meta">不明 | 不明</p>
         <p>14323 leaderboards • 5878 tasks • 12923 datasets • 168563 papers with code. Contact us on: hello@<strong>paperswithcode</strong>.com .</p>
-        <div class="explain"><strong>ポイント：</strong>Papers with Code、1万4300超のリーダーボードを掲載<br><strong>要約：</strong>Papers with Codeのサイトには現在、14323件のリーダーボード、5878件のタスク、12923件のデータセット、168563件のコード付き論文が掲載されている。</div>
+        <div class="explain"><strong>ポイント：</strong>Papers with Codeに1万4000超のリーダーボード<br><strong>要約：</strong>Papers with CodeのSOTA一覧ページ。14,323件のリーダーボード、5,878件のタスク、12,923件のデータセット、168,563件のコード付き論文を掲載し、hello@paperswithcode.comで連絡を受け付けている。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
         <a href="https://web.archive.org/web/20250630093841/https:/paperswithcode.com/sota" target="_blank">論文を読む</a>
       </div>
       <div class="card">
-        <h4>r/MachineLearning on Reddit: Reviving PapersWithCode (by Hugging Face) [P]</h4>
+        <h4>Papers With Code Alternative: SOTA Leaderboards and Archived Data | CodeSOTA | CodeSOTA</h4>
         <p class="meta">不明 | 不明</p>
-        <p>So far, I&#x27;ve only <strong>parsed high-impact papers for which I know they&#x27;re SOTA</strong>, like Qwen 3.5 and 3.6, RF-DETR for object detection, DINOv3…</p>
-        <div class="explain"><strong>ポイント：</strong>Hugging FaceによるPapersWithCode復活の取り組みが話題<br><strong>要約：</strong>Redditのr/MachineLearningでHugging FaceによるPapersWithCode復活の取り組みが投稿された。現時点ではQwen 3.5や3.6、物体検出のRF-DETR、DINOv3など、SOTAと分かっている影響力の大きい論文のみを解析しているという。</div>
+        <p>Codesota · Papers with CodeA dispatch on the archived Meta registryIssue: April 22, 2026 ... Direct answer: <strong>Papers With Code was retired by Meta in July 2025</strong>.</p>
+        <div class="explain"><strong>ポイント：</strong>MetaがPapers With Codeを2025年7月に廃止したと明記<br><strong>要約：</strong>CodeSOTAがPapers With Codeの代替とアーカイブデータを案内する記事。同サイトはMetaによって2025年7月に廃止されたと明記し、SOTAリーダーボードと過去データの参照先を示している。</div>
         <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://www.reddit.com/r/MachineLearning/comments/1tgmwqr/reviving_paperswithcode_by_hugging_face_p/" target="_blank">論文を読む</a>
+        <a href="https://www.codesota.com/papers-with-code" target="_blank">論文を読む</a>
       </div>
     </div>
     <h3>Semantic Scholar</h3>
     <div class="card-grid">
-      <div class="card">
-        <h4>Explainable Artificial Intelligence (XAI): Concepts, Taxonomies, Opportunities and Challenges toward Responsible AI</h4>
-        <p class="meta">A. Barredo-Arrieta, Natalia Díaz-Rodríguez, J. del Ser, Adrien Bennetot, S. Tabik, A. Barbado, S. Garcı́a, S. Gil-López, D. Molina, Richard Benjamins, Raja Chatila, F. Herrera | 2019</p>
-        <p>In the last years, Artificial Intelligence (AI) has achieved a notable momentum that may deliver the best of expectations over many application sectors across the field. For this to occur, the entire community stands in front of the barrier of explainability, an inherent problem of AI techniques bro</p>
-        <div class="explain"><strong>ポイント：</strong>XAIの概念・分類・課題を整理し責任あるAIへの道筋を示す論文<br><strong>要約：</strong>近年のAIは多くの分野で成果を上げる一方、判断根拠の不透明さが社会実装の障壁となっている。本論文は説明可能AI（XAI）の概念・分類・研究課題を体系的に整理し、責任あるAIの実現に向けた展望を示す。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://arxiv.org/abs/1910.10045" target="_blank">論文を読む</a>
-      </div>
-      <div class="card">
-        <h4>Explanation in Artificial Intelligence: Insights from the Social Sciences</h4>
-        <p class="meta">T. Miller | 2017</p>
-        <p>There has been a recent resurgence in the area of explainable artificial intelligence as researchers and practitioners seek to make their algorithms more understandable. Much of this research is focused on explicitly explaining decisions or actions to a human observer, and it should not be controver</p>
-        <div class="explain"><strong>ポイント：</strong>社会科学の説明理論を援用しXAIの説明手法と課題を整理する研究<br><strong>要約：</strong>XAI研究が盛んになり、アルゴリズムの判断を人に説明する手法の必要性が高まっている。本論文は社会科学における説明の理論を参照し、AIの説明をどう設計・評価すべきかを論じる。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://arxiv.org/abs/1706.07269" target="_blank">論文を読む</a>
-      </div>
-      <div class="card">
-        <h4>High-performance medicine: the convergence of human and artificial intelligence</h4>
-        <p class="meta">E. Topol | 2019</p>
-        <p></p>
-        <div class="explain"><strong>ポイント：</strong>人間とAIの融合による高性能医療の現状と課題を概観するレビュー<br><strong>要約：</strong>医療分野では人間の医師とAIの役割分担のあり方が急速に問われている。本稿は両者の融合が実現する高性能医療の姿と、そこに至るまでの技術的・制度的課題をレビューとして整理する。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://www.semanticscholar.org/paper/f134abeaf9bfd41f29b97aec675ec31895bf541d" target="_blank">論文を読む</a>
-      </div>
-      <div class="card">
-        <h4>Systematic review of research on artificial intelligence applications in higher education – where are the educators?</h4>
-        <p class="meta">O. Zawacki-Richter, V. Marín, M. Bond, F. Gouverneur | 2019</p>
-        <p>According to various international reports, Artificial Intelligence in Education (AIEd) is one of the currently emerging fields in educational technology. Whilst it has been around for about 30 years, it is still unclear for educators how to make pedagogical advantage of it on a broader scale, and h</p>
-        <div class="explain"><strong>ポイント：</strong>高等教育のAI応用研究を系統的にレビューし教育者の視点を問う<br><strong>要約：</strong>AIEdは教育技術の新領域として注目されるが、教育者が授業でどう活用するかは依然不明確である。本論文は高等教育におけるAI応用研究を系統的にレビューし、教育者視点の研究が不足している点を指摘する。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://www.semanticscholar.org/paper/04de4d9eb0d53025c8ab6c99d1e743f4c1bc1eb6" target="_blank">論文を読む</a>
-      </div>
-      <div class="card">
-        <h4>Revised Surgical CAse REport (SCARE) guideline: An update for the age of Artificial Intelligence</h4>
-        <p class="meta">Ahmed Kerwan, A. Al-Jabir, Ginimol Mathew, C. Sohrabi, Rasha Rashid, T. Franchi, M. Nicola, M. Agha, R. Agha | 2025</p>
-        <p>Introduction: Artificial intelligence (AI) is rapidly transforming healthcare and scientific publishing. Reporting guidelines need to be updated to take into account this advance. The SCARE Guideline 2025 update adds a new AI-focused domain to promote transparency, reproducibility, and ethical integ</p>
-        <div class="explain"><strong>ポイント：</strong>外科症例報告ガイドラインSCAREがAI時代向けに改訂される<br><strong>要約：</strong>AIが医療と科学出版を急速に変える中、症例報告の記載基準も見直しが求められている。SCAREガイドライン2025年版はAIに関する項目を新設し、透明性・再現性・倫理的整合性の確保を促す。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://www.semanticscholar.org/paper/a9a654ea503386cbfd8bb119fc650cc3d08dc206" target="_blank">論文を読む</a>
-      </div>
-      <div class="card">
-        <h4>Peeking Inside the Black-Box: A Survey on Explainable Artificial Intelligence (XAI)</h4>
-        <p class="meta">Amina Adadi, M. Berrada | 2018</p>
-        <p>At the dawn of the fourth industrial revolution, we are witnessing a fast and widespread adoption of artificial intelligence (AI) in our daily life, which contributes to accelerating the shift towards a more algorithmic society. However, even with such unprecedented advancements, a key impediment to</p>
-        <div class="explain"><strong>ポイント：</strong>XAIの研究動向をサーベイしブラックボックス問題を整理する論文<br><strong>要約：</strong>AIの社会実装が進む一方、判断過程が見えないブラックボックス性が普及の妨げになっている。本論文は説明可能AI（XAI）の研究をサーベイし、手法の分類と今後の課題を整理する。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://www.semanticscholar.org/paper/21dff47a4142445f83016da0819ffe6dd2947f66" target="_blank">論文を読む</a>
-      </div>
-      <div class="card">
-        <h4>Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy</h4>
-        <p class="meta">Yogesh Kumar Dwivedi, Laurie Hughes, E. Ismagilova, G. Aarts, Crispin R. Coombs, Tom Crick, Y. Duan, R. Dwivedi, J. Edwards, Aled Eirug, Vassilis Galanos, P. V. Ilavarasan, M. Janssen, Paul Jones, A. Kar, Hatice Kizgin, Bianca Kronemann, B. Lal, B. Lucini, Rony Medaglia, K. Le Meunier-Fitzhugh, L. Le Meunier-FitzHugh, S. Misra, E. Mogaji, S. Sharma, J. Singh, Vishnupriya Raghavan, R. Raman, Nripendra P. Rana, Spyridon Samothrakis, Jak Spencer, K. Tamilmani, Annie Tubadji, Paul Walton, Michael D. Williams | 2019</p>
-        <p>As far back as the industrial revolution, significant development in technical innovation has succeeded in transforming numerous manual tasks and processes that had been in existence for decades where humans had reached the limits of physical capacity. Artificial Intelligence (AI) offers this same t</p>
-        <div class="explain"><strong>ポイント：</strong>AIがもたらす課題と機会を学際的視点で整理し研究課題を示す論文<br><strong>要約：</strong>産業革命が肉体労働を置き換えたのと同様に、AIは知的作業のあり方を大きく変えようとしている。本論文は複数分野の専門家の視点から、AIが生む課題と機会、研究・実務・政策の課題を整理する。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://www.semanticscholar.org/paper/6a132499ca1dc0d23cfe7d5db841b819df63b51b" target="_blank">論文を読む</a>
-      </div>
-      <div class="card">
-        <h4>Sparks of Artificial General Intelligence: Early experiments with GPT-4</h4>
-        <p class="meta">Sébastien Bubeck, Varun Chandrasekaran, Ronen Eldan, J. Gehrke, E. Horvitz, Ece Kamar, Peter Lee, Yin Lee, Yuan-Fang Li, Scott M. Lundberg, H. Nori, Hamid Palangi, Marco Tulio Ribeiro, Yi Zhang | 2023</p>
-        <p>Artificial intelligence (AI) researchers have been developing and refining large language models (LLMs) that exhibit remarkable capabilities across a variety of domains and tasks, challenging our understanding of learning and cognition. The latest model developed by OpenAI, GPT-4, was trained using </p>
-        <div class="explain"><strong>ポイント：</strong>GPT-4の初期実験から汎用人工知能（AGI）の萌芽を探る論文<br><strong>要約：</strong>大規模言語モデルは多様な領域で高い能力を示し、学習や認知の理解に新たな問いを投げかけている。本論文はOpenAIのGPT-4に対する初期実験を通じ、汎用人工知能（AGI）の萌芽とみられる能力を検証する。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://arxiv.org/abs/2303.12712" target="_blank">論文を読む</a>
-      </div>
-      <div class="card">
-        <h4>Artificial Intelligence</h4>
-        <p class="meta">Bart Verheij, M. Wiering | 2017</p>
-        <p></p>
-        <div class="explain"><strong>ポイント：</strong>人工知能（AI）を主題とし概念や研究領域を概説する文献（本文未取得）<br><strong>要約：</strong>本項目は「Artificial Intelligence」というタイトルの文献で、本文テキストは取得できていない。タイトルからはAIの概念や研究領域を概説する内容とみられるが、詳細は原典での確認が必要である。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://www.semanticscholar.org/paper/de4b9bc12ddb6b9f6090c032ef5c6290bd64ef36" target="_blank">論文を読む</a>
-      </div>
-      <div class="card">
-        <h4>Transparency In The reporting of Artificial INtelligence – the TITAN guideline</h4>
-        <p class="meta">R. Agha, Ginimol Mathew, Rasha Rashid, Ahmed Kerwan, A. Al-Jabir, C. Sohrabi, T. Franchi, M. Nicola, M. Agha | 2025</p>
-        <p>The use of AI in research and the literature is increasing. The need for transparency is clear. Here we present a guideline to transparently reporting the use of AI in any manuscript in general. The guideline items cover; declaration, purpose and scope, AI tools and configuration, data inputs and sa</p>
-        <div class="explain"><strong>ポイント：</strong>AI利用を研究論文でどう開示するかを定めるTITANガイドライン<br><strong>要約：</strong>研究や論文でのAI利用が増える中、その使われ方を透明に示す必要性が高まっている。TITANガイドラインは宣言、目的と範囲、使用ツールと設定、データ入力などの項目で、原稿におけるAI利用の報告方法を定める。</div>
-        <p class="meta">AI技術の進歩を示す論文です。</p>
-        <a href="https://www.semanticscholar.org/paper/312e66bcee5bad5376a97f4d771ecdcca2c78078" target="_blank">論文を読む</a>
-      </div>
     </div>
 </div>
 </body>
